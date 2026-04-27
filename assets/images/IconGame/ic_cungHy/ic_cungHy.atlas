@@ -1,0 +1,97 @@
+
+ic_cungHy.png
+size: 519,1040
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Layer 1
+  rotate: false
+  xy: 402, 203
+  size: 115, 120
+  orig: 176, 194
+  offset: 25, 74
+  index: -1
+bgTren
+  rotate: false
+  xy: 2, 620
+  size: 281, 418
+  orig: 281, 419
+  offset: 0, 1
+  index: -1
+bgg
+  rotate: false
+  xy: 2, 248
+  size: 244, 370
+  orig: 244, 370
+  offset: 0, 0
+  index: -1
+dau
+  rotate: false
+  xy: 248, 248
+  size: 88, 79
+  orig: 88, 79
+  offset: 0, 0
+  index: -1
+element
+  rotate: true
+  xy: 285, 575
+  size: 239, 182
+  orig: 241, 184
+  offset: 1, 1
+  index: -1
+khungHu
+  rotate: true
+  xy: 293, 61
+  size: 185, 107
+  orig: 185, 107
+  offset: 0, 0
+  index: -1
+light
+  rotate: false
+  xy: 285, 816
+  size: 223, 222
+  orig: 263, 263
+  offset: 20, 20
+  index: -1
+sd
+  rotate: true
+  xy: 2, 2
+  size: 244, 289
+  orig: 244, 299
+  offset: 0, 0
+  index: -1
+sd2
+  rotate: true
+  xy: 248, 329
+  size: 244, 147
+  orig: 244, 161
+  offset: 0, 9
+  index: -1
+tay1
+  rotate: false
+  xy: 402, 110
+  size: 85, 91
+  orig: 85, 91
+  offset: 0, 0
+  index: -1
+tay2
+  rotate: false
+  xy: 402, 42
+  size: 67, 66
+  orig: 67, 66
+  offset: 0, 0
+  index: -1
+tay3
+  rotate: false
+  xy: 338, 278
+  size: 56, 49
+  orig: 56, 49
+  offset: 0, 0
+  index: -1
+txtt
+  rotate: true
+  xy: 397, 325
+  size: 248, 107
+  orig: 250, 110
+  offset: 1, 1
+  index: -1

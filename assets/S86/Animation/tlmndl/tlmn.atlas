@@ -1,0 +1,20 @@
+
+tlmn.png
+size: 346,234
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 2
+  size: 279, 230
+  orig: 279, 362
+  offset: 0, 66
+  index: -1
+tlmn
+  rotate: true
+  xy: 283, 79
+  size: 153, 61
+  orig: 157, 65
+  offset: 2, 2
+  index: -1

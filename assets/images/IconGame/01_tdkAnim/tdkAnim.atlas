@@ -1,0 +1,146 @@
+
+tdkAnim.png
+size: 2048,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Layer 1
+  rotate: false
+  xy: 2, 82
+  size: 281, 424
+  orig: 281, 424
+  offset: 0, 0
+  index: -1
+Layer 10
+  rotate: false
+  xy: 285, 325
+  size: 515, 181
+  orig: 515, 181
+  offset: 0, 0
+  index: -1
+Layer 11
+  rotate: false
+  xy: 98, 17
+  size: 26, 63
+  orig: 26, 63
+  offset: 0, 0
+  index: -1
+Layer 12
+  rotate: true
+  xy: 1318, 461
+  size: 45, 122
+  orig: 45, 122
+  offset: 0, 0
+  index: -1
+Layer 13
+  rotate: false
+  xy: 986, 220
+  size: 34, 64
+  orig: 34, 64
+  offset: 0, 0
+  index: -1
+Layer 14
+  rotate: true
+  xy: 1162, 305
+  size: 28, 63
+  orig: 28, 63
+  offset: 0, 0
+  index: -1
+Layer 15
+  rotate: false
+  xy: 802, 286
+  size: 227, 220
+  orig: 227, 220
+  offset: 0, 0
+  index: -1
+Layer 17
+  rotate: true
+  xy: 285, 70
+  size: 253, 353
+  orig: 253, 353
+  offset: 0, 0
+  index: -1
+Layer 2
+  rotate: false
+  xy: 1031, 437
+  size: 285, 69
+  orig: 285, 69
+  offset: 0, 0
+  index: -1
+Layer 3
+  rotate: false
+  xy: 802, 160
+  size: 87, 124
+  orig: 87, 124
+  offset: 0, 0
+  index: -1
+Layer 4
+  rotate: false
+  xy: 640, 93
+  size: 87, 44
+  orig: 87, 44
+  offset: 0, 0
+  index: -1
+Layer 5
+  rotate: false
+  xy: 1031, 302
+  size: 129, 133
+  orig: 129, 133
+  offset: 0, 0
+  index: -1
+Layer 6
+  rotate: false
+  xy: 740, 160
+  size: 60, 163
+  orig: 60, 163
+  offset: 0, 0
+  index: -1
+Layer 7
+  rotate: false
+  xy: 891, 174
+  size: 93, 110
+  orig: 93, 110
+  offset: 0, 0
+  index: -1
+Layer 8
+  rotate: false
+  xy: 2, 2
+  size: 94, 78
+  orig: 94, 78
+  offset: 0, 0
+  index: -1
+Layer 9
+  rotate: false
+  xy: 1442, 469
+  size: 46, 37
+  orig: 46, 37
+  offset: 0, 0
+  index: -1
+den
+  rotate: true
+  xy: 640, 139
+  size: 184, 98
+  orig: 184, 98
+  offset: 0, 0
+  index: -1
+mắt
+  rotate: false
+  xy: 1031, 293
+  size: 7, 7
+  orig: 7, 7
+  offset: 0, 0
+  index: -1
+mắt'
+  rotate: false
+  xy: 1031, 293
+  size: 7, 7
+  orig: 7, 7
+  offset: 0, 0
+  index: -1
+áo
+  rotate: true
+  xy: 1162, 335
+  size: 100, 147
+  orig: 100, 147
+  offset: 0, 0
+  index: -1

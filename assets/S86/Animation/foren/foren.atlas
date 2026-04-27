@@ -1,0 +1,90 @@
+
+foren.png
+size: 443,892
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+alsa1
+  rotate: true
+  xy: 231, 2
+  size: 130, 210
+  orig: 130, 210
+  offset: 0, 0
+  index: -1
+anna
+  rotate: false
+  xy: 231, 134
+  size: 94, 188
+  orig: 136, 188
+  offset: 42, 0
+  index: -1
+bg
+  rotate: false
+  xy: 2, 324
+  size: 344, 566
+  orig: 386, 584
+  offset: 21, 9
+  index: -1
+dau1
+  rotate: true
+  xy: 2, 27
+  size: 87, 92
+  orig: 87, 92
+  offset: 0, 0
+  index: -1
+kri
+  rotate: false
+  xy: 327, 151
+  size: 94, 134
+  orig: 96, 136
+  offset: 1, 1
+  index: -1
+nuoc
+  rotate: true
+  xy: 2, 116
+  size: 206, 227
+  orig: 208, 231
+  offset: 1, 1
+  index: -1
+olaf
+  rotate: false
+  xy: 348, 287
+  size: 79, 125
+  orig: 79, 125
+  offset: 0, 0
+  index: -1
+t1
+  rotate: true
+  xy: 327, 305
+  size: 17, 19
+  orig: 19, 21
+  offset: 1, 1
+  index: -1
+t2
+  rotate: true
+  xy: 429, 402
+  size: 10, 11
+  orig: 12, 13
+  offset: 1, 1
+  index: -1
+toc
+  rotate: false
+  xy: 96, 56
+  size: 78, 58
+  orig: 78, 58
+  offset: 0, 0
+  index: -1
+tuan_loc
+  rotate: false
+  xy: 348, 414
+  size: 88, 186
+  orig: 88, 189
+  offset: 0, 3
+  index: -1
+txt1
+  rotate: true
+  xy: 348, 602
+  size: 288, 85
+  orig: 289, 87
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,48 @@
+
+baccarat.png
+size: 1424,384
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+LABAI1
+  rotate: true
+  xy: 1237, 189
+  size: 193, 185
+  orig: 264, 234
+  offset: 37, 20
+  index: -1
+Layer 5 copy
+  rotate: true
+  xy: 554, 101
+  size: 281, 418
+  orig: 334, 556
+  offset: 27, 69
+  index: -1
+QUACAU
+  rotate: false
+  xy: 1237, 30
+  size: 158, 157
+  orig: 160, 160
+  offset: 1, 1
+  index: -1
+eyes
+  rotate: false
+  xy: 2, 28
+  size: 69, 21
+  orig: 72, 22
+  offset: 1, 0
+  index: -1
+girl
+  rotate: true
+  xy: 2, 51
+  size: 331, 550
+  orig: 331, 550
+  offset: 0, 0
+  index: -1
+logo
+  rotate: true
+  xy: 974, 2
+  size: 380, 261
+  orig: 482, 310
+  offset: 52, 23
+  index: -1

@@ -1,0 +1,34 @@
+
+dragontiger.png
+size: 1156,286
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Layer 1
+  rotate: true
+  xy: 2, 3
+  size: 281, 418
+  orig: 283, 420
+  offset: 1, 1
+  index: -1
+ho
+  rotate: true
+  xy: 756, 2
+  size: 282, 304
+  orig: 286, 323
+  offset: 3, 18
+  index: -1
+logo
+  rotate: true
+  xy: 1062, 4
+  size: 280, 92
+  orig: 282, 97
+  offset: 1, 3
+  index: -1
+long
+  rotate: true
+  xy: 422, 29
+  size: 255, 332
+  orig: 266, 334
+  offset: 10, 1
+  index: -1

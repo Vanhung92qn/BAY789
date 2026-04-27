@@ -1,0 +1,76 @@
+
+bgcandy.png
+size: 836,348
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Group 68
+  rotate: true
+  xy: 2, 2
+  size: 344, 566
+  orig: 386, 584
+  offset: 21, 9
+  index: -1
+asangkiem
+  rotate: false
+  xy: 683, 195
+  size: 151, 151
+  orig: 182, 157
+  offset: 16, 5
+  index: -1
+kiem
+  rotate: false
+  xy: 683, 169
+  size: 139, 24
+  orig: 141, 26
+  offset: 1, 1
+  index: -1
+ktim
+  rotate: false
+  xy: 683, 88
+  size: 84, 79
+  orig: 84, 79
+  offset: 0, 0
+  index: -1
+ktim_manh6
+  rotate: false
+  xy: 769, 106
+  size: 26, 24
+  orig: 26, 24
+  offset: 0, 0
+  index: -1
+ktim_manh7
+  rotate: false
+  xy: 769, 132
+  size: 41, 35
+  orig: 41, 35
+  offset: 0, 0
+  index: -1
+tai non trai 2
+  rotate: false
+  xy: 628, 46
+  size: 33, 24
+  orig: 33, 24
+  offset: 0, 0
+  index: -1
+tainonphai2
+  rotate: false
+  xy: 628, 24
+  size: 28, 20
+  orig: 28, 20
+  offset: 0, 0
+  index: -1
+text1
+  rotate: true
+  xy: 570, 72
+  size: 274, 111
+  orig: 274, 126
+  offset: 0, 5
+  index: -1
+tnho
+  rotate: false
+  xy: 570, 9
+  size: 56, 61
+  orig: 56, 61
+  offset: 0, 0
+  index: -1

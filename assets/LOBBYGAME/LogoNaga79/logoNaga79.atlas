@@ -1,0 +1,146 @@
+
+logoNaga79.png
+size: 855,285
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bgg
+  rotate: false
+  xy: 280, 91
+  size: 394, 192
+  orig: 394, 194
+  offset: 0, 0
+  index: -1
+fire/FX_BG2_00000
+  rotate: false
+  xy: 448, 5
+  size: 102, 41
+  orig: 134, 45
+  offset: 14, 0
+  index: -1
+fire/FX_BG2_00001
+  rotate: false
+  xy: 668, 7
+  size: 104, 40
+  orig: 134, 45
+  offset: 14, 0
+  index: -1
+fire/FX_BG2_00002
+  rotate: true
+  xy: 800, 96
+  size: 105, 40
+  orig: 134, 45
+  offset: 14, 0
+  index: -1
+fire/FX_BG2_00003
+  rotate: true
+  xy: 758, 95
+  size: 106, 40
+  orig: 134, 45
+  offset: 15, 0
+  index: -1
+fire/FX_BG2_00004
+  rotate: true
+  xy: 717, 93
+  size: 108, 39
+  orig: 134, 45
+  offset: 15, 0
+  index: -1
+fire/FX_BG2_00005
+  rotate: true
+  xy: 676, 91
+  size: 110, 39
+  orig: 134, 45
+  offset: 14, 0
+  index: -1
+fire/FX_BG2_00006
+  rotate: false
+  xy: 738, 52
+  size: 113, 39
+  orig: 134, 45
+  offset: 13, 0
+  index: -1
+fire/FX_BG2_00007
+  rotate: false
+  xy: 738, 203
+  size: 114, 39
+  orig: 134, 45
+  offset: 13, 0
+  index: -1
+fire/FX_BG2_00008
+  rotate: false
+  xy: 738, 244
+  size: 115, 39
+  orig: 134, 45
+  offset: 12, 0
+  index: -1
+fire/FX_BG2_00009
+  rotate: false
+  xy: 504, 49
+  size: 116, 40
+  orig: 134, 45
+  offset: 12, 0
+  index: -1
+fire/FX_BG2_00010
+  rotate: false
+  xy: 552, 7
+  size: 114, 40
+  orig: 134, 45
+  offset: 13, 0
+  index: -1
+fire/FX_BG2_00011
+  rotate: false
+  xy: 622, 49
+  size: 114, 40
+  orig: 134, 45
+  offset: 14, 0
+  index: -1
+fire/FX_BG2_00012
+  rotate: false
+  xy: 222, 2
+  size: 112, 42
+  orig: 134, 45
+  offset: 15, 0
+  index: -1
+fire/FX_BG2_00013
+  rotate: false
+  xy: 280, 47
+  size: 112, 42
+  orig: 134, 45
+  offset: 14, 0
+  index: -1
+fire/FX_BG2_00014
+  rotate: false
+  xy: 336, 3
+  size: 110, 42
+  orig: 134, 45
+  offset: 14, 0
+  index: -1
+fire/FX_BG2_00015
+  rotate: false
+  xy: 394, 48
+  size: 108, 41
+  orig: 134, 45
+  offset: 14, 0
+  index: -1
+tittle
+  rotate: true
+  xy: 2, 15
+  size: 268, 108
+  orig: 271, 110
+  offset: 2, 1
+  index: -1
+tittle2
+  rotate: true
+  xy: 112, 15
+  size: 268, 108
+  orig: 271, 110
+  offset: 2, 1
+  index: -1
+tittle_bg
+  rotate: true
+  xy: 222, 46
+  size: 237, 56
+  orig: 240, 58
+  offset: 2, 1
+  index: -1

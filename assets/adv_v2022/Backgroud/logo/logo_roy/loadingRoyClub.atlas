@@ -1,0 +1,307 @@
+
+loadingRoyClub.png
+size: 2020,794
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1Club
+  rotate: false
+  xy: 1168, 9
+  size: 234, 86
+  orig: 242, 95
+  offset: 4, 4
+  index: -1
+1chop 1
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 10
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 11
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 12
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 13
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 14
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 15
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 16
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 17
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 18
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 2
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 3
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 4
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 5
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 6
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 7
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 8
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1chop 9
+  rotate: false
+  xy: 1168, 409
+  size: 24, 24
+  orig: 26, 26
+  offset: 1, 1
+  index: -1
+1kHUNG LOGO
+  rotate: true
+  xy: 859, 33
+  size: 400, 307
+  orig: 400, 323
+  offset: 0, 0
+  index: -1
+1kHUNG-duoi-LOGO
+  rotate: false
+  xy: 1219, 681
+  size: 318, 111
+  orig: 320, 111
+  offset: 0, 0
+  index: -1
+1thanh gat
+  rotate: true
+  xy: 1404, 2
+  size: 56, 161
+  orig: 58, 164
+  offset: 1, 1
+  index: -1
+1tron xoay
+  rotate: true
+  xy: 1716, 26
+  size: 62, 63
+  orig: 64, 65
+  offset: 1, 1
+  index: -1
+anhsangsau
+  rotate: false
+  xy: 859, 435
+  size: 358, 357
+  orig: 358, 357
+  offset: 0, 0
+  index: -1
+effect logo
+  rotate: false
+  xy: 2, 3
+  size: 855, 789
+  orig: 857, 791
+  offset: 1, 1
+  index: -1
+frames/g1
+  rotate: false
+  xy: 1219, 409
+  size: 272, 114
+  orig: 288, 154
+  offset: 8, 20
+  index: -1
+frames/g2
+  rotate: false
+  xy: 1219, 409
+  size: 272, 114
+  orig: 288, 154
+  offset: 8, 20
+  index: -1
+frames/g22
+  rotate: false
+  xy: 1219, 409
+  size: 272, 114
+  orig: 288, 154
+  offset: 8, 20
+  index: -1
+frames/g11
+  rotate: false
+  xy: 1168, 253
+  size: 272, 154
+  orig: 288, 154
+  offset: 8, 0
+  index: -1
+frames/g12
+  rotate: false
+  xy: 1168, 97
+  size: 272, 154
+  orig: 288, 154
+  offset: 8, 0
+  index: -1
+frames/g13
+  rotate: false
+  xy: 1494, 506
+  size: 273, 154
+  orig: 288, 154
+  offset: 7, 0
+  index: -1
+frames/g14
+  rotate: true
+  xy: 1716, 90
+  size: 259, 146
+  orig: 288, 154
+  offset: 8, 8
+  index: -1
+frames/g15
+  rotate: true
+  xy: 1820, 533
+  size: 259, 154
+  orig: 288, 154
+  offset: 8, 0
+  index: -1
+frames/g16
+  rotate: true
+  xy: 1864, 272
+  size: 259, 154
+  orig: 288, 154
+  offset: 8, 0
+  index: -1
+frames/g17
+  rotate: true
+  xy: 1864, 12
+  size: 258, 154
+  orig: 288, 154
+  offset: 8, 0
+  index: -1
+frames/g18
+  rotate: false
+  xy: 1493, 351
+  size: 272, 153
+  orig: 288, 154
+  offset: 8, 1
+  index: -1
+frames/g19
+  rotate: false
+  xy: 1442, 196
+  size: 272, 153
+  orig: 288, 154
+  offset: 8, 0
+  index: -1
+frames/g20
+  rotate: false
+  xy: 1539, 662
+  size: 279, 130
+  orig: 288, 154
+  offset: 1, 4
+  index: -1
+frames/g21
+  rotate: false
+  xy: 1442, 60
+  size: 272, 134
+  orig: 288, 154
+  offset: 8, 0
+  index: -1
+frames/g3
+  rotate: false
+  xy: 1219, 525
+  size: 273, 154
+  orig: 288, 154
+  offset: 7, 0
+  index: -1
+frames/g4
+  rotate: false
+  xy: 1219, 525
+  size: 273, 154
+  orig: 288, 154
+  offset: 7, 0
+  index: -1
+frames/g5
+  rotate: false
+  xy: 1219, 525
+  size: 273, 154
+  orig: 288, 154
+  offset: 7, 0
+  index: -1
+frames/g6
+  rotate: false
+  xy: 1219, 525
+  size: 273, 154
+  orig: 288, 154
+  offset: 7, 0
+  index: -1

@@ -1,0 +1,27 @@
+
+mohop_lacXN.png
+size: 841,329
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DayHop
+  rotate: false
+  xy: 2, 2
+  size: 370, 325
+  orig: 370, 326
+  offset: 0, 0
+  index: -1
+lighting01
+  rotate: false
+  xy: 701, 186
+  size: 138, 141
+  orig: 150, 143
+  offset: 8, 0
+  index: -1
+lighting02
+  rotate: false
+  xy: 374, 3
+  size: 325, 324
+  orig: 332, 332
+  offset: 3, 4
+  index: -1

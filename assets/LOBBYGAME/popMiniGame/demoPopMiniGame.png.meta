@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "9da0233c-339e-4ead-8c9b-3dd1d834c81c",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1561,
+  "height": 738,
+  "platformSettings": {},
+  "subMetas": {
+    "demoPopMiniGame": {
+      "ver": "1.0.6",
+      "uuid": "78a5e4c5-392e-4628-b3fd-c19b2818643d",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "9da0233c-339e-4ead-8c9b-3dd1d834c81c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 1561,
+      "height": 738,
+      "rawWidth": 1561,
+      "rawHeight": 738,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

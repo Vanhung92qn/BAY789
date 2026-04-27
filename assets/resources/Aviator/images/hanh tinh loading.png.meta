@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "19e84af2-fd9f-40e6-9631-820b2e998964",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 75,
+  "height": 74,
+  "platformSettings": {},
+  "subMetas": {
+    "hanh tinh loading": {
+      "ver": "1.0.6",
+      "uuid": "2e30af72-a064-4096-9655-c44e22c5124c",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "19e84af2-fd9f-40e6-9631-820b2e998964",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 75,
+      "height": 74,
+      "rawWidth": 75,
+      "rawHeight": 74,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

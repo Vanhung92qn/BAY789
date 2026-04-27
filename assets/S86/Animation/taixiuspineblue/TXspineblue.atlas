@@ -1,0 +1,41 @@
+
+TXspineblue.png
+size: 964,591
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+as
+  rotate: false
+  xy: 2, 14
+  size: 570, 575
+  orig: 573, 577
+  offset: 2, 1
+  index: -1
+as copy
+  rotate: false
+  xy: 797, 133
+  size: 154, 214
+  orig: 155, 214
+  offset: 0, 0
+  index: -1
+particle
+  rotate: false
+  xy: 797, 2
+  size: 126, 129
+  orig: 152, 152
+  offset: 13, 15
+  index: -1
+tai
+  rotate: true
+  xy: 574, 18
+  size: 329, 221
+  orig: 331, 223
+  offset: 1, 1
+  index: -1
+xiu
+  rotate: false
+  xy: 574, 349
+  size: 388, 240
+  orig: 390, 242
+  offset: 1, 1
+  index: -1

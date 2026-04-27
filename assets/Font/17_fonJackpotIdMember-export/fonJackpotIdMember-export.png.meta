@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "52f8ba93-ef72-42da-9ace-f53f3f462473",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 85,
+  "height": 84,
+  "platformSettings": {},
+  "subMetas": {
+    "fonJackpotIdMember-export": {
+      "ver": "1.0.6",
+      "uuid": "89fd43c6-3b7f-4964-9407-a451ac856b99",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "52f8ba93-ef72-42da-9ace-f53f3f462473",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": 0.5,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 84,
+      "height": 83,
+      "rawWidth": 85,
+      "rawHeight": 84,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

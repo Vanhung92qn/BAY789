@@ -1,0 +1,62 @@
+
+minipoker.png
+size: 522,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+4
+  rotate: false
+  xy: 481, 91
+  size: 30, 41
+  orig: 32, 43
+  offset: 1, 1
+  index: -1
+5
+  rotate: false
+  xy: 481, 134
+  size: 35, 51
+  orig: 37, 53
+  offset: 1, 1
+  index: -1
+A
+  rotate: true
+  xy: 348, 2
+  size: 50, 66
+  orig: 52, 68
+  offset: 1, 1
+  index: -1
+Mini
+  rotate: true
+  xy: 481, 187
+  size: 79, 39
+  orig: 83, 41
+  offset: 2, 1
+  index: -1
+POKER
+  rotate: false
+  xy: 348, 54
+  size: 131, 38
+  orig: 133, 42
+  offset: 1, 2
+  index: -1
+bg
+  rotate: false
+  xy: 2, 4
+  size: 344, 262
+  orig: 386, 584
+  offset: 21, 4
+  index: -1
+can
+  rotate: true
+  xy: 416, 11
+  size: 41, 65
+  orig: 43, 67
+  offset: 1, 1
+  index: -1
+khung
+  rotate: true
+  xy: 348, 94
+  size: 172, 131
+  orig: 174, 135
+  offset: 1, 1
+  index: -1

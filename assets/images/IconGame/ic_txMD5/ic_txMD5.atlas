@@ -1,0 +1,111 @@
+
+ic_txMD5.png
+size: 1605,294
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TXX
+  rotate: false
+  xy: 1065, 67
+  size: 150, 52
+  orig: 150, 52
+  offset: 0, 0
+  index: -1
+bat
+  rotate: false
+  xy: 1306, 148
+  size: 164, 144
+  orig: 164, 144
+  offset: 0, 0
+  index: -1
+bat_up
+  rotate: false
+  xy: 1472, 140
+  size: 131, 152
+  orig: 132, 153
+  offset: 0, 1
+  index: -1
+bg2
+  rotate: true
+  xy: 2, 11
+  size: 281, 418
+  orig: 281, 419
+  offset: 0, 1
+  index: -1
+bgtrong
+  rotate: true
+  xy: 422, 48
+  size: 244, 364
+  orig: 244, 364
+  offset: 0, 0
+  index: -1
+fx
+  rotate: false
+  xy: 788, 17
+  size: 275, 275
+  orig: 275, 275
+  offset: 0, 0
+  index: -1
+khungVi
+  rotate: false
+  xy: 422, 14
+  size: 210, 32
+  orig: 210, 32
+  offset: 0, 0
+  index: -1
+line1
+  rotate: false
+  xy: 1306, 18
+  size: 131, 128
+  orig: 131, 128
+  offset: 0, 0
+  index: -1
+sdBrush
+  rotate: false
+  xy: 1065, 121
+  size: 239, 171
+  orig: 242, 186
+  offset: 3, 10
+  index: -1
+sicbo11
+  rotate: false
+  xy: 1065, 5
+  size: 123, 60
+  orig: 125, 64
+  offset: 2, 2
+  index: -1
+viTai
+  rotate: false
+  xy: 1439, 2
+  size: 24, 28
+  orig: 25, 29
+  offset: 1, 1
+  index: -1
+viXiu
+  rotate: false
+  xy: 1465, 2
+  size: 24, 28
+  orig: 25, 29
+  offset: 1, 1
+  index: -1
+xx1
+  rotate: true
+  xy: 1217, 20
+  size: 99, 79
+  orig: 102, 83
+  offset: 0, 0
+  index: -1
+xx2
+  rotate: true
+  xy: 1536, 60
+  size: 78, 62
+  orig: 80, 65
+  offset: 0, 0
+  index: -1
+xx3
+  rotate: false
+  xy: 1439, 32
+  size: 95, 106
+  orig: 98, 106
+  offset: 0, 0
+  index: -1

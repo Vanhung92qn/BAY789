@@ -1,0 +1,104 @@
+
+taixiu.png
+size: 1521,353
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Tai
+  rotate: true
+  xy: 1424, 33
+  size: 116, 77
+  orig: 121, 85
+  offset: 3, 3
+  index: -1
+Xiu
+  rotate: false
+  xy: 1138, 5
+  size: 116, 77
+  orig: 121, 85
+  offset: 4, 3
+  index: -1
+bg
+  rotate: true
+  xy: 2, 7
+  size: 344, 566
+  orig: 386, 584
+  offset: 21, 9
+  index: -1
+bg1
+  rotate: true
+  xy: 570, 7
+  size: 344, 566
+  orig: 386, 584
+  offset: 21, 9
+  index: -1
+bg2
+  rotate: false
+  xy: 1138, 84
+  size: 202, 90
+  orig: 204, 93
+  offset: 1, 2
+  index: -1
+cha
+  rotate: true
+  xy: 1138, 176
+  size: 175, 311
+  orig: 175, 311
+  offset: 0, 0
+  index: -1
+tai1
+  rotate: true
+  xy: 1411, 2
+  size: 29, 30
+  orig: 62, 46
+  offset: 16, 8
+  index: -1
+toc1
+  rotate: true
+  xy: 1256, 24
+  size: 58, 101
+  orig: 58, 101
+  offset: 0, 0
+  index: -1
+toc2
+  rotate: false
+  xy: 1451, 215
+  size: 62, 65
+  orig: 62, 65
+  offset: 0, 0
+  index: -1
+toc3
+  rotate: false
+  xy: 1359, 27
+  size: 50, 55
+  orig: 50, 55
+  offset: 0, 0
+  index: -1
+xiu1
+  rotate: false
+  xy: 1443, 2
+  size: 29, 29
+  orig: 56, 43
+  offset: 13, 7
+  index: -1
+xx1
+  rotate: false
+  xy: 1451, 151
+  size: 62, 62
+  orig: 64, 64
+  offset: 1, 1
+  index: -1
+xx2
+  rotate: true
+  xy: 1451, 282
+  size: 69, 68
+  orig: 71, 70
+  offset: 1, 1
+  index: -1
+xx3
+  rotate: true
+  xy: 1342, 84
+  size: 90, 80
+  orig: 93, 84
+  offset: 1, 2
+  index: -1

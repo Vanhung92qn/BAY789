@@ -1,0 +1,251 @@
+
+DoiCanhThienThan1.png
+size: 827,1026
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx
+  rotate: true
+  xy: 807, 729
+  size: 147, 17
+  orig: 147, 17
+  offset: 0, 0
+  index: -1
+fx2
+  rotate: true
+  xy: 807, 878
+  size: 146, 18
+  orig: 146, 18
+  offset: 0, 0
+  index: -1
+fx3
+  rotate: true
+  xy: 309, 847
+  size: 74, 10
+  orig: 74, 10
+  offset: 0, 0
+  index: -1
+fx4
+  rotate: false
+  xy: 635, 749
+  size: 123, 103
+  orig: 123, 103
+  offset: 0, 0
+  index: -1
+fx_wing/wing_0
+  rotate: false
+  xy: 2, 805
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_1
+  rotate: false
+  xy: 304, 725
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_10
+  rotate: false
+  xy: 253, 371
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_11
+  rotate: false
+  xy: 2, 333
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_12
+  rotate: false
+  xy: 504, 268
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_13
+  rotate: false
+  xy: 253, 253
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_14
+  rotate: false
+  xy: 2, 215
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_15
+  rotate: true
+  xy: 253, 2
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_16
+  rotate: false
+  xy: 2, 97
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_17
+  rotate: true
+  xy: 371, 2
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_18
+  rotate: true
+  xy: 489, 2
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_19
+  rotate: true
+  xy: 607, 17
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_2
+  rotate: false
+  xy: 555, 622
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_3
+  rotate: false
+  xy: 2, 687
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_4
+  rotate: false
+  xy: 2, 569
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_5
+  rotate: false
+  xy: 296, 607
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_6
+  rotate: false
+  xy: 547, 504
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_7
+  rotate: false
+  xy: 253, 489
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_8
+  rotate: false
+  xy: 2, 451
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+fx_wing/wing_9
+  rotate: false
+  xy: 504, 386
+  size: 249, 116
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+light
+  rotate: true
+  xy: 725, 84
+  size: 80, 89
+  orig: 80, 89
+  offset: 0, 0
+  index: -1
+ring2
+  rotate: false
+  xy: 2, 923
+  size: 319, 101
+  orig: 319, 101
+  offset: 0, 0
+  index: -1
+s2
+  rotate: false
+  xy: 725, 166
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+s3
+  rotate: false
+  xy: 635, 854
+  size: 170, 170
+  orig: 170, 170
+  offset: 0, 0
+  index: -1
+w1
+  rotate: false
+  xy: 2, 9
+  size: 247, 86
+  orig: 247, 86
+  offset: 0, 0
+  index: -1
+w2
+  rotate: true
+  xy: 760, 740
+  size: 112, 44
+  orig: 112, 44
+  offset: 0, 0
+  index: -1
+w3
+  rotate: true
+  xy: 253, 664
+  size: 91, 41
+  orig: 91, 41
+  offset: 0, 0
+  index: -1
+w4
+  rotate: true
+  xy: 253, 757
+  size: 73, 46
+  orig: 73, 46
+  offset: 0, 0
+  index: -1
+w5
+  rotate: false
+  xy: 253, 871
+  size: 54, 50
+  orig: 54, 50
+  offset: 0, 0
+  index: -1
+w6
+  rotate: false
+  xy: 253, 832
+  size: 49, 37
+  orig: 49, 37
+  offset: 0, 0
+  index: -1
+wing
+  rotate: false
+  xy: 323, 843
+  size: 310, 181
+  orig: 310, 181
+  offset: 0, 0
+  index: -1

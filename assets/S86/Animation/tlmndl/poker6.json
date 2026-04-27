@@ -1,0 +1,100 @@
+{
+"skeleton": {
+	"hash": "BUzsX3xXubvbVxdbeo793Vk5gkc",
+	"spine": "3.8.75",
+	"x": -170.8,
+	"y": -2.59,
+	"width": 332.45,
+	"height": 190.29,
+	"images": "C:/Users/C50/PSD/UI GAME/saowin/saowin/17_icon_TLMN/PNG",
+	"audio": "C:/Users/quan/Desktop/Game bài/TLMN Solo"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "Miền Nam", "parent": "root", "x": 0.88, "y": 12.83 },
+	{ "name": "Tiến lên", "parent": "root", "length": 33.01, "rotation": 88.99, "x": 7.24, "y": 69.57 },
+	{ "name": "Layer 21", "parent": "root", "length": 46.09, "rotation": 7.35, "x": -108.56, "y": 124.57 }
+],
+"slots": [
+	{ "name": "Layer 16", "bone": "Layer 21", "attachment": "Layer 16" },
+	{ "name": "Miền Nam", "bone": "Miền Nam", "attachment": "Miền Nam" },
+	{ "name": "Miền Nam2", "bone": "Miền Nam", "color": "ffffff45", "attachment": "Miền Nam", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"Miền Nam": {
+				"Miền Nam": { "x": -4.23, "y": 30.08, "width": 330, "height": 91 }
+			},
+			"Miền Nam2": {
+				"Miền Nam": { "x": -4.23, "y": 30.08, "width": 330, "height": 91 }
+			},
+			"Layer 16": {
+				"Layer 16": { "x": 13.74, "y": -50.49, "scaleX": 0.6, "scaleY": 0.6, "width": 149, "height": 218 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"Miền Nam2": {
+				"color": [
+					{ "color": "ffffff2d" },
+					{ "time": 0.3333, "color": "ffffff00" },
+					{ "time": 0.6667, "color": "ffffff2d" },
+					{ "time": 1, "color": "ffffff00" },
+					{ "time": 1.3333, "color": "ffffff2d" }
+				]
+			}
+		},
+		"bones": {
+			"Tiến lên": {
+				"translate": [
+					{},
+					{ "time": 0.3333, "y": 6.95 },
+					{ "time": 0.6333 },
+					{ "time": 1, "y": 6.95 },
+					{ "time": 1.3333 }
+				],
+				"scale": [
+					{},
+					{ "time": 0.3333, "x": 0.915, "y": 0.915 },
+					{ "time": 0.6333 },
+					{ "time": 1, "x": 0.915, "y": 0.915 },
+					{ "time": 1.3333 }
+				]
+			},
+			"Miền Nam": {
+				"translate": [
+					{},
+					{ "time": 0.3333, "y": 6.37 },
+					{ "time": 0.6333 },
+					{ "time": 0.9667, "y": 6.37 },
+					{ "time": 1.3333 }
+				],
+				"scale": [
+					{},
+					{ "time": 0.3333, "x": 1.075, "y": 1.075 },
+					{ "time": 0.6333 },
+					{ "time": 0.9667, "x": 1.075, "y": 1.075 },
+					{ "time": 1.3333 }
+				]
+			},
+			"Layer 21": {
+				"translate": [
+					{ "x": 3.47, "y": -11.58 },
+					{ "time": 0.6667, "x": -11.58, "y": 1.74 },
+					{ "time": 1.3333, "x": 3.47, "y": -11.58 }
+				],
+				"scale": [
+					{ "x": 0.8, "y": 0.8 },
+					{ "time": 0.6667, "x": 0.968, "y": 0.968 },
+					{ "time": 1.3333, "x": 0.8, "y": 0.8 }
+				]
+			}
+		}
+	}
+}
+}

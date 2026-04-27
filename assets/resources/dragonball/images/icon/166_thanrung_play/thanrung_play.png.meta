@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "74ea6421-8256-482c-ba2a-74fa0a205f13",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "thanrung_play": {
+      "ver": "1.0.6",
+      "uuid": "3346ebc2-71cf-4257-8ed0-d3a5155171e6",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "74ea6421-8256-482c-ba2a-74fa0a205f13",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": -0.5,
+      "trimX": 2,
+      "trimY": 3,
+      "width": 507,
+      "height": 507,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

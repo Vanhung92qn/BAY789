@@ -1,0 +1,20 @@
+
+bot789.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lightq
+  rotate: false
+  xy: 1, 1
+  size: 136, 111
+  orig: 136, 111
+  offset: 0, 0
+  index: -1
+bot3
+  rotate: false
+  xy: 139, 1
+  size: 102, 92
+  orig: 102, 92
+  offset: 0, 0
+  index: -1

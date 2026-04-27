@@ -1,0 +1,34 @@
+
+dl2.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+light
+  rotate: false
+  xy: 1, 1
+  size: 500, 500
+  orig: 500, 500
+  offset: 0, 0
+  index: -1
+tt
+  rotate: false
+  xy: 503, 1
+  size: 430, 373
+  orig: 430, 373
+  offset: 0, 0
+  index: -1
+t
+  rotate: false
+  xy: 503, 376
+  size: 357, 211
+  orig: 357, 211
+  offset: 0, 0
+  index: -1
+ssa
+  rotate: false
+  xy: 1, 589
+  size: 560, 120
+  orig: 560, 120
+  offset: 0, 0
+  index: -1

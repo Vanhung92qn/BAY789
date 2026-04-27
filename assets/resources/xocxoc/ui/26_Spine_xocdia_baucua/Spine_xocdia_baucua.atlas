@@ -1,0 +1,27 @@
+
+Spine_xocdia_baucua.png
+size: 273,194
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+caidia
+  rotate: true
+  xy: 2, 6
+  size: 186, 135
+  orig: 186, 135
+  offset: 0, 0
+  index: -1
+caito
+  rotate: false
+  xy: 139, 79
+  size: 132, 113
+  orig: 132, 113
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 139, 2
+  size: 119, 75
+  orig: 119, 88
+  offset: 0, 0
+  index: -1

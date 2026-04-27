@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "28f818df-35d4-4cbf-9c7c-507ae4df5bde",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 105,
+  "height": 68,
+  "platformSettings": {},
+  "subMetas": {
+    "Taixiudaigia": {
+      "ver": "1.0.6",
+      "uuid": "914c9950-5a88-43fd-b0f8-0672fa343541",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "28f818df-35d4-4cbf-9c7c-507ae4df5bde",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 11,
+      "trimY": 0,
+      "width": 83,
+      "height": 68,
+      "rawWidth": 105,
+      "rawHeight": 68,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

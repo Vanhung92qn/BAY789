@@ -1,0 +1,13 @@
+
+sicbo_effect.png
+size: 92,97
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lighting01
+  rotate: false
+  xy: 2, 2
+  size: 88, 93
+  orig: 96, 96
+  offset: 4, 2
+  index: -1

@@ -1,0 +1,101 @@
+{
+"skeleton": {
+	"hash": "Yhm567N+P0e4HiCFqrLDO2KslZw",
+	"spine": "3.8.75",
+	"x": -780.05,
+	"y": -93.74,
+	"width": 1560.05,
+	"height": 97.45,
+	"fps": 24,
+	"images": "C:/Users/Admin/SOUCRE/GameBaiDev/assets/S86/Animation/topbar/1/PNG",
+	"audio": "C:\\Users\\Admin\\SOUCRE\\GameBaiDev\\assets\\S86\\Animation\\topbar\\1\\06_top"
+},
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "day", "bone": "root", "attachment": "day" },
+	{ "name": "dentat", "bone": "root", "attachment": "dentat" },
+	{ "name": "den2", "bone": "root", "attachment": "den2" },
+	{ "name": "den1", "bone": "root", "attachment": "den1" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"den1": {
+				"den1": {
+					"type": "mesh",
+					"uvs": [ 0, 0.45388, 0.47878, 0.31395, 0.92686, 0.37248, 1, 0.43062, 1, 0.99961, 0, 0.99961 ],
+					"triangles": [ 2, 1, 4, 1, 5, 4, 2, 4, 3, 0, 5, 1 ],
+					"vertices": [ -780.05, -23.34, -33.1, -5.29, 665.9, -12.84, 780, -20.34, 780, -93.74, -780.05, -93.74 ],
+					"hull": 6,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 0 ],
+					"width": 1560,
+					"height": 129
+				}
+			},
+			"den2": {
+				"den2": {
+					"type": "mesh",
+					"uvs": [ 0, 0.36047, 0.37279, 0.39574, 0.44314, 0.67519, 0.59923, 0.73372, 0.62141, 0.4655, 0.72837, 0.24419, 1, 0.38411, 1, 0.99961, 0, 0.99961 ],
+					"triangles": [ 2, 8, 3, 3, 8, 7, 6, 5, 7, 5, 3, 7, 1, 8, 2, 4, 3, 5, 0, 8, 1 ],
+					"vertices": [ -780.05, -11.29, -198.45, -15.84, -88.7, -51.89, 154.8, -59.44, 189.4, -24.84, 356.25, 3.71, 780, -14.34, 780, -93.74, -780.05, -93.74 ],
+					"hull": 9,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 0 ],
+					"width": 1560,
+					"height": 129
+				}
+			},
+			"day": {
+				"day": {
+					"type": "mesh",
+					"uvs": [ 0, 0.41899, 1, 0.36047, 1, 0.99961, 0, 0.99961 ],
+					"triangles": [ 1, 0, 2, 0, 3, 2 ],
+					"vertices": [ -780.05, -18.84, 780, -11.29, 780, -93.74, -780.05, -93.74 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 0 ],
+					"width": 1560,
+					"height": 129
+				}
+			},
+			"dentat": {
+				"dentat": {
+					"type": "mesh",
+					"uvs": [ 0, 0.43062, 1, 0.33721, 1, 0.99961, 0, 0.99961 ],
+					"triangles": [ 1, 0, 2, 0, 3, 2 ],
+					"vertices": [ -780.05, -20.34, 780, -8.29, 780, -93.74, -780.05, -93.74 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 0 ],
+					"width": 1560,
+					"height": 129
+				}
+			}
+		}
+	}
+],
+"animations": {
+	"animtion0": {
+		"slots": {
+			"den1": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff" },
+					{ "time": 1.6667, "color": "ffffff00" },
+					{ "time": 2.5, "color": "ffffffff" },
+					{ "time": 3.3333, "color": "ffffff00" }
+				]
+			},
+			"den2": {
+				"color": [
+					{ "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffff00" },
+					{ "time": 1.6667, "color": "ffffffff" },
+					{ "time": 2.5, "color": "ffffff00" },
+					{ "time": 3.3333, "color": "ffffffff" }
+				]
+			}
+		}
+	}
+}
+}

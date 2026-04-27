@@ -1,0 +1,27 @@
+
+anim_toast_win.png
+size: 557,248
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Layer 1
+  rotate: false
+  xy: 247, 137
+  size: 200, 41
+  orig: 220, 42
+  offset: 13, 0
+  index: -1
+frame_win_red
+  rotate: false
+  xy: 247, 180
+  size: 308, 66
+  orig: 308, 66
+  offset: 0, 0
+  index: -1
+glow_05
+  rotate: false
+  xy: 2, 2
+  size: 243, 244
+  orig: 243, 244
+  offset: 0, 0
+  index: -1

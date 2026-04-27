@@ -1,0 +1,20 @@
+
+anim_toast_result.png
+size: 951,146
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01
+  rotate: false
+  xy: 2, 2
+  size: 683, 142
+  orig: 756, 153
+  offset: 15, 3
+  index: -1
+Layer 1
+  rotate: false
+  xy: 687, 92
+  size: 262, 52
+  orig: 289, 55
+  offset: 18, 1
+  index: -1

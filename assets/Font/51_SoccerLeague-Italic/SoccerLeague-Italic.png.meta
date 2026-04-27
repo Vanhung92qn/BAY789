@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "b461dab4-0b22-45a5-b403-11d466e56b77",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 895,
+  "height": 2041,
+  "platformSettings": {},
+  "subMetas": {
+    "SoccerLeague-Italic": {
+      "ver": "1.0.6",
+      "uuid": "d7e68fc0-2f4b-4475-a79f-795e00f179c2",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "b461dab4-0b22-45a5-b403-11d466e56b77",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 891,
+      "height": 2037,
+      "rawWidth": 895,
+      "rawHeight": 2041,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

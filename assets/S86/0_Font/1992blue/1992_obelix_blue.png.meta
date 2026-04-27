@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "36f9573f-a769-45a5-9d62-55fdb3274ffa",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 86,
+  "height": 87,
+  "platformSettings": {},
+  "subMetas": {
+    "1992_obelix_blue": {
+      "ver": "1.0.6",
+      "uuid": "36930c26-c040-4449-a0b2-487d37b62f2d",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "36f9573f-a769-45a5-9d62-55fdb3274ffa",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1,
+      "offsetY": 1,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 84,
+      "height": 85,
+      "rawWidth": 86,
+      "rawHeight": 87,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+"skeleton": {
+	"hash": "XCywX0X3qX6VMte7EYlokw6Opa4",
+	"spine": "3.8.75",
+	"x": -2185,
+	"y": -307,
+	"width": 4370,
+	"height": 614,
+	"images": "C:/Users/ThicPC/Downloads",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root" },
+	{ "name": "bone2", "parent": "bone" },
+	{ "name": "bone3", "parent": "bone" },
+	{ "name": "bone4", "parent": "bone" },
+	{ "name": "bone5", "parent": "bone" },
+	{ "name": "bone6", "parent": "bone" },
+	{ "name": "bone7", "parent": "root" }
+],
+"slots": [
+	{ "name": "bg12", "bone": "bone", "attachment": "bg12" },
+	{ "name": "Moon 1", "bone": "bone2", "attachment": "Moon 1" },
+	{ "name": "Moon 2", "bone": "bone3", "attachment": "Moon 2" },
+	{ "name": "Moon 3", "bone": "bone4", "attachment": "Moon 3" },
+	{ "name": "Moon 4", "bone": "bone5", "attachment": "Moon 4" },
+	{ "name": "Planet", "bone": "bone6", "attachment": "Planet" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"bg12": {
+				"bg12": { "x": 2210, "width": 4370, "height": 614 }
+			},
+			"Moon 1": {
+				"Moon 1": { "x": 1647.44, "y": 37.46, "width": 145, "height": 146 }
+			},
+			"Moon 2": {
+				"Moon 2": { "x": 1910.17, "y": 80.19, "width": 81, "height": 81 }
+			},
+			"Moon 3": {
+				"Moon 3": { "x": 1629.63, "y": -129, "width": 40, "height": 40 }
+			},
+			"Moon 4": {
+				"Moon 4": { "x": 1845.83, "y": -70.21, "width": 55, "height": 55 }
+			},
+			"Planet": {
+				"Planet": { "x": 2700.09, "y": -74.59, "scaleX": 0.5, "scaleY": 0.5, "width": 504, "height": 502 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"bones": {
+			"bone": {
+				"translate": [
+					{},
+					{ "time": 73.3333, "x": -3267.62 }
+				]
+			},
+			"bone6": {
+				"rotate": [
+					{ "time": 30.8667 },
+					{ "time": 39.6333, "angle": -2.4 },
+					{ "time": 50.9333 }
+				],
+				"scale": [
+					{ "time": 30.8667 },
+					{ "time": 39.6333, "x": 0.98, "y": 0.98 },
+					{ "time": 50.9333 }
+				]
+			},
+			"bone2": {
+				"rotate": [
+					{ "time": 20.0333 },
+					{ "time": 23.7333, "angle": 6 },
+					{ "time": 33.6 }
+				],
+				"translate": [
+					{ "time": 20.0333 },
+					{ "time": 28.7, "x": 57.97, "y": -70 },
+					{ "time": 33.6 }
+				]
+			},
+			"bone4": {
+				"rotate": [
+					{ "time": 16.7 },
+					{ "time": 25.6667, "angle": 4.8 }
+				],
+				"translate": [
+					{ "time": 16.7 },
+					{ "time": 25.6667, "x": -76.02, "y": 62 }
+				]
+			},
+			"bone5": {
+				"rotate": [
+					{ "time": 14.5667 },
+					{ "time": 23.4333, "angle": -1.2 }
+				],
+				"translate": [
+					{ "time": 14.5667 },
+					{ "time": 23.4333, "x": -128.02 },
+					{ "time": 28.4, "x": -232.02, "y": 22 }
+				]
+			},
+			"bone3": {
+				"rotate": [
+					{ "time": 19.6667 },
+					{ "time": 24, "angle": -2.4 }
+				],
+				"translate": [
+					{ "time": 19.6667 },
+					{ "time": 24, "x": -136.02 },
+					{ "time": 31.9333, "x": -136.02, "y": -110 }
+				]
+			}
+		}
+	}
+}
+}

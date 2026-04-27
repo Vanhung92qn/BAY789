@@ -1,0 +1,265 @@
+
+cung hy.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG
+  rotate: false
+  xy: 298, 438
+  size: 117, 173
+  orig: 117, 173
+  offset: 0, 0
+  index: -1
+Coin1
+  rotate: false
+  xy: 995, 935
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+Coin1Light
+  rotate: false
+  xy: 277, 2
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+Coin1_00
+  rotate: true
+  xy: 876, 748
+  size: 46, 43
+  orig: 46, 43
+  offset: 0, 0
+  index: -1
+Coin1_01
+  rotate: false
+  xy: 313, 134
+  size: 46, 43
+  orig: 46, 43
+  offset: 0, 0
+  index: -1
+Coin1_02
+  rotate: false
+  xy: 313, 89
+  size: 46, 43
+  orig: 46, 43
+  offset: 0, 0
+  index: -1
+Coin1_03
+  rotate: false
+  xy: 313, 44
+  size: 46, 43
+  orig: 46, 43
+  offset: 0, 0
+  index: -1
+Coin1_04
+  rotate: false
+  xy: 366, 233
+  size: 46, 43
+  orig: 46, 43
+  offset: 0, 0
+  index: -1
+Coin1_05
+  rotate: false
+  xy: 362, 188
+  size: 46, 43
+  orig: 46, 43
+  offset: 0, 0
+  index: -1
+Coin1_06
+  rotate: false
+  xy: 679, 570
+  size: 46, 43
+  orig: 46, 43
+  offset: 0, 0
+  index: -1
+Coin1_07
+  rotate: false
+  xy: 727, 570
+  size: 46, 43
+  orig: 46, 43
+  offset: 0, 0
+  index: -1
+Coin1_Shadow
+  rotate: false
+  xy: 885, 648
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+Coin2
+  rotate: true
+  xy: 876, 726
+  size: 20, 35
+  orig: 20, 35
+  offset: 0, 0
+  index: -1
+Coin2Light
+  rotate: false
+  xy: 417, 576
+  size: 20, 35
+  orig: 20, 35
+  offset: 0, 0
+  index: -1
+Coin2_Shadow
+  rotate: false
+  xy: 964, 770
+  size: 30, 45
+  orig: 30, 45
+  offset: 0, 0
+  index: -1
+Coin3
+  rotate: true
+  xy: 921, 736
+  size: 31, 36
+  orig: 31, 36
+  offset: 0, 0
+  index: -1
+Coin3Light
+  rotate: false
+  xy: 417, 540
+  size: 29, 34
+  orig: 29, 34
+  offset: 0, 0
+  index: -1
+Coin3_Shadow
+  rotate: false
+  xy: 921, 769
+  size: 41, 46
+  orig: 41, 46
+  offset: 0, 0
+  index: -1
+Coin5
+  rotate: false
+  xy: 995, 993
+  size: 27, 29
+  orig: 27, 29
+  offset: 0, 0
+  index: -1
+Coin5Light
+  rotate: false
+  xy: 995, 962
+  size: 27, 29
+  orig: 27, 29
+  offset: 0, 0
+  index: -1
+Coin5_Shadow
+  rotate: false
+  xy: 885, 685
+  size: 37, 39
+  orig: 37, 39
+  offset: 0, 0
+  index: -1
+CungHy
+  rotate: true
+  xy: 231, 20
+  size: 148, 44
+  orig: 148, 44
+  offset: 0, 0
+  index: -1
+CungHyLight
+  rotate: true
+  xy: 277, 27
+  size: 141, 34
+  orig: 141, 34
+  offset: 0, 0
+  index: -1
+CungHy_Shadow
+  rotate: true
+  xy: 366, 278
+  size: 158, 54
+  orig: 158, 54
+  offset: 0, 0
+  index: -1
+Frame
+  rotate: false
+  xy: 2, 170
+  size: 294, 441
+  orig: 294, 441
+  offset: 0, 0
+  index: -1
+Ground
+  rotate: false
+  xy: 443, 591
+  size: 234, 203
+  orig: 234, 203
+  offset: 0, 0
+  index: -1
+PhatTai
+  rotate: false
+  xy: 679, 726
+  size: 195, 68
+  orig: 195, 68
+  offset: 0, 0
+  index: -1
+PhatTaiLight
+  rotate: true
+  xy: 298, 243
+  size: 193, 66
+  orig: 193, 66
+  offset: 0, 0
+  index: -1
+PhatTai_Shadow
+  rotate: true
+  xy: 915, 817
+  size: 205, 78
+  orig: 205, 78
+  offset: 0, 0
+  index: -1
+Spakle
+  rotate: false
+  xy: 298, 179
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1
+light
+  rotate: false
+  xy: 298, 179
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1
+Sparkle_Back - Copy
+  rotate: false
+  xy: 2, 26
+  size: 227, 142
+  orig: 227, 142
+  offset: 0, 0
+  index: -1
+Sparkle_Small
+  rotate: false
+  xy: 679, 615
+  size: 109, 109
+  orig: 109, 109
+  offset: 0, 0
+  index: -1
+cay1
+  rotate: false
+  xy: 443, 796
+  size: 234, 226
+  orig: 234, 226
+  offset: 0, 0
+  index: -1
+cay2
+  rotate: false
+  xy: 679, 796
+  size: 234, 226
+  orig: 234, 226
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 790, 630
+  size: 93, 94
+  orig: 93, 94
+  offset: 0, 0
+  index: -1
+glow2_back
+  rotate: false
+  xy: 2, 613
+  size: 439, 409
+  orig: 439, 409
+  offset: 0, 0
+  index: -1

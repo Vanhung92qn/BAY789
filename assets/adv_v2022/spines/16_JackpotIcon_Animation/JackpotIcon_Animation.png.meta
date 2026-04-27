@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "76d13714-a627-42c6-961b-00bef47588f4",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 237,
+  "height": 237,
+  "platformSettings": {},
+  "subMetas": {
+    "JackpotIcon_Animation": {
+      "ver": "1.0.6",
+      "uuid": "76af8eda-a210-4322-b162-55140ae9488f",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "76d13714-a627-42c6-961b-00bef47588f4",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 233,
+      "height": 233,
+      "rawWidth": 237,
+      "rawHeight": 237,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

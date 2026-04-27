@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "4647c11b-bf0e-4e1b-a931-3367fd60818f",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 843,
+  "height": 220,
+  "platformSettings": {},
+  "subMetas": {
+    "lasVegasTile": {
+      "ver": "1.0.6",
+      "uuid": "b7769901-0e44-45f8-998c-e5d1b2b638dc",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "4647c11b-bf0e-4e1b-a931-3367fd60818f",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 0,
+      "width": 841,
+      "height": 220,
+      "rawWidth": 843,
+      "rawHeight": 220,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,76 @@
+
+tamquoc.png
+size: 1138,331
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CHA
+  rotate: false
+  xy: 422, 11
+  size: 301, 318
+  orig: 301, 318
+  offset: 0, 0
+  index: -1
+LOGO
+  rotate: true
+  xy: 886, 26
+  size: 303, 146
+  orig: 307, 151
+  offset: 2, 4
+  index: -1
+bg2
+  rotate: true
+  xy: 2, 48
+  size: 281, 418
+  orig: 281, 419
+  offset: 0, 1
+  index: -1
+fire
+  rotate: true
+  xy: 725, 23
+  size: 306, 159
+  orig: 350, 350
+  offset: 6, 78
+  index: -1
+gay
+  rotate: true
+  xy: 2, 2
+  size: 44, 139
+  orig: 46, 141
+  offset: 1, 1
+  index: -1
+mu1
+  rotate: false
+  xy: 143, 19
+  size: 55, 27
+  orig: 55, 27
+  offset: 0, 0
+  index: -1
+mu2
+  rotate: true
+  xy: 200, 10
+  size: 36, 33
+  orig: 36, 33
+  offset: 0, 0
+  index: -1
+tay
+  rotate: true
+  xy: 1034, 90
+  size: 86, 102
+  orig: 86, 102
+  offset: 0, 0
+  index: -1
+tay2
+  rotate: false
+  xy: 1034, 178
+  size: 92, 151
+  orig: 92, 151
+  offset: 0, 0
+  index: -1
+vai1
+  rotate: false
+  xy: 1034, 4
+  size: 99, 84
+  orig: 99, 84
+  offset: 0, 0
+  index: -1

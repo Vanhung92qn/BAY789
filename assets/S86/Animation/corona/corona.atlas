@@ -1,0 +1,279 @@
+
+corona.png
+size: 522,917
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Untitled-12
+  rotate: true
+  xy: 239, 3
+  size: 99, 71
+  orig: 99, 71
+  offset: 0, 0
+  index: -1
+Untitled-13
+  rotate: false
+  xy: 348, 355
+  size: 105, 69
+  orig: 105, 70
+  offset: 0, 1
+  index: -1
+Untitled-14
+  rotate: false
+  xy: 312, 5
+  size: 108, 77
+  orig: 110, 78
+  offset: 0, 0
+  index: -1
+bg111
+  rotate: false
+  xy: 2, 349
+  size: 344, 566
+  orig: 386, 584
+  offset: 21, 9
+  index: -1
+bongbong0
+  rotate: false
+  xy: 330, 216
+  size: 131, 131
+  orig: 131, 131
+  offset: 0, 0
+  index: -1
+bongbong1
+  rotate: false
+  xy: 135, 2
+  size: 102, 100
+  orig: 131, 131
+  offset: 15, 16
+  index: -1
+bongbong2
+  rotate: true
+  xy: 348, 426
+  size: 103, 102
+  orig: 131, 131
+  offset: 14, 15
+  index: -1
+bongbong3
+  rotate: false
+  xy: 348, 669
+  size: 116, 117
+  orig: 131, 131
+  offset: 8, 8
+  index: -1
+bongbong4
+  rotate: true
+  xy: 348, 788
+  size: 127, 123
+  orig: 131, 131
+  offset: 2, 5
+  index: -1
+bongbong5
+  rotate: false
+  xy: 2, 102
+  size: 131, 130
+  orig: 131, 131
+  offset: 0, 1
+  index: -1
+bongbong6
+  rotate: true
+  xy: 325, 84
+  size: 130, 126
+  orig: 131, 131
+  offset: 1, 3
+  index: -1
+fire0
+  rotate: false
+  xy: 96, 53
+  size: 18, 23
+  orig: 65, 81
+  offset: 26, 3
+  index: -1
+fire1
+  rotate: true
+  xy: 264, 105
+  size: 42, 45
+  orig: 65, 81
+  offset: 14, 3
+  index: -1
+fire2
+  rotate: false
+  xy: 463, 321
+  size: 45, 56
+  orig: 65, 81
+  offset: 16, 4
+  index: -1
+fire3
+  rotate: false
+  xy: 455, 379
+  size: 55, 56
+  orig: 65, 81
+  offset: 8, 11
+  index: -1
+fire4
+  rotate: true
+  xy: 460, 607
+  size: 60, 54
+  orig: 65, 81
+  offset: 4, 18
+  index: -1
+fire5
+  rotate: true
+  xy: 460, 543
+  size: 62, 52
+  orig: 65, 81
+  offset: 1, 23
+  index: -1
+fire6
+  rotate: true
+  xy: 466, 725
+  size: 61, 47
+  orig: 65, 81
+  offset: 1, 28
+  index: -1
+fire7
+  rotate: true
+  xy: 463, 258
+  size: 61, 43
+  orig: 65, 81
+  offset: 2, 33
+  index: -1
+fire8
+  rotate: false
+  xy: 466, 684
+  size: 50, 39
+  orig: 65, 81
+  offset: 12, 36
+  index: -1
+logo11
+  rotate: false
+  xy: 2, 234
+  size: 326, 113
+  orig: 326, 113
+  offset: 0, 0
+  index: -1
+virus402
+  rotate: true
+  xy: 96, 78
+  size: 22, 20
+  orig: 22, 20
+  offset: 0, 0
+  index: -1
+virus403
+  rotate: true
+  xy: 264, 149
+  size: 83, 59
+  orig: 83, 59
+  offset: 0, 0
+  index: -1
+virus404
+  rotate: false
+  xy: 118, 80
+  size: 15, 20
+  orig: 15, 20
+  offset: 0, 0
+  index: -1
+virus405
+  rotate: true
+  xy: 96, 11
+  size: 40, 16
+  orig: 40, 16
+  offset: 0, 0
+  index: -1
+virus406
+  rotate: true
+  xy: 311, 105
+  size: 42, 12
+  orig: 42, 12
+  offset: 0, 0
+  index: -1
+virus407
+  rotate: true
+  xy: 2, 9
+  size: 91, 92
+  orig: 91, 92
+  offset: 0, 0
+  index: -1
+virus408
+  rotate: false
+  xy: 453, 85
+  size: 26, 25
+  orig: 26, 25
+  offset: 0, 0
+  index: -1
+virus409
+  rotate: true
+  xy: 114, 6
+  size: 22, 13
+  orig: 22, 13
+  offset: 0, 0
+  index: -1
+virus410
+  rotate: false
+  xy: 481, 87
+  size: 28, 23
+  orig: 28, 23
+  offset: 0, 0
+  index: -1
+virus411
+  rotate: true
+  xy: 114, 30
+  size: 21, 18
+  orig: 21, 18
+  offset: 0, 0
+  index: -1
+virus510
+  rotate: true
+  xy: 452, 437
+  size: 92, 48
+  orig: 92, 48
+  offset: 0, 0
+  index: -1
+virus511
+  rotate: true
+  xy: 116, 53
+  size: 23, 15
+  orig: 23, 15
+  offset: 0, 0
+  index: -1
+virus512
+  rotate: true
+  xy: 453, 112
+  size: 102, 57
+  orig: 102, 57
+  offset: 0, 0
+  index: -1
+virus513
+  rotate: true
+  xy: 348, 531
+  size: 136, 110
+  orig: 136, 110
+  offset: 0, 0
+  index: -1
+virus514
+  rotate: false
+  xy: 312, 93
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+virus515
+  rotate: false
+  xy: 422, 11
+  size: 98, 71
+  orig: 98, 71
+  offset: 0, 0
+  index: -1
+virus516
+  rotate: false
+  xy: 135, 104
+  size: 127, 128
+  orig: 127, 128
+  offset: 0, 0
+  index: -1
+virus517
+  rotate: true
+  xy: 473, 823
+  size: 92, 45
+  orig: 92, 45
+  offset: 0, 0
+  index: -1

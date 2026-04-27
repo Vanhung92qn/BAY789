@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "342d61cf-4c57-4abf-99f7-8a45279dfba9",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 276,
+  "height": 431,
+  "platformSettings": {},
+  "subMetas": {
+    "BIMAT_CLEOPATRA_hit": {
+      "ver": "1.0.6",
+      "uuid": "459e4b57-392d-46d5-9d5b-f8e7474a4d22",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "342d61cf-4c57-4abf-99f7-8a45279dfba9",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 276,
+      "height": 431,
+      "rawWidth": 276,
+      "rawHeight": 431,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

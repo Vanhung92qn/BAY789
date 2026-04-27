@@ -1,0 +1,97 @@
+
+cowboy.png
+size: 745,526
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 564, 173
+  size: 135, 351
+  orig: 135, 351
+  offset: 0, 0
+  index: -1
+13
+  rotate: false
+  xy: 2, 89
+  size: 288, 435
+  orig: 290, 436
+  offset: 1, 0
+  index: -1
+2
+  rotate: false
+  xy: 292, 94
+  size: 270, 430
+  orig: 280, 537
+  offset: 0, 107
+  index: -1
+AO11
+  rotate: true
+  xy: 505, 2
+  size: 60, 177
+  orig: 60, 177
+  offset: 0, 0
+  index: -1
+T2
+  rotate: false
+  xy: 505, 65
+  size: 36, 27
+  orig: 36, 28
+  offset: 0, 1
+  index: -1
+base_logo
+  rotate: false
+  xy: 2, 2
+  size: 298, 85
+  orig: 300, 87
+  offset: 1, 1
+  index: -1
+c1
+  rotate: false
+  xy: 684, 17
+  size: 40, 45
+  orig: 42, 47
+  offset: 1, 1
+  index: -1
+e1
+  rotate: false
+  xy: 701, 271
+  size: 40, 61
+  orig: 42, 63
+  offset: 1, 1
+  index: -1
+e2
+  rotate: false
+  xy: 701, 210
+  size: 42, 59
+  orig: 44, 61
+  offset: 1, 1
+  index: -1
+khan
+  rotate: true
+  xy: 564, 64
+  size: 107, 158
+  orig: 107, 158
+  offset: 0, 0
+  index: -1
+tay
+  rotate: false
+  xy: 701, 334
+  size: 41, 80
+  orig: 41, 80
+  offset: 0, 0
+  index: -1
+tay1
+  rotate: true
+  xy: 302, 3
+  size: 89, 201
+  orig: 89, 201
+  offset: 0, 0
+  index: -1
+tay11
+  rotate: false
+  xy: 701, 416
+  size: 27, 108
+  orig: 27, 108
+  offset: 0, 0
+  index: -1

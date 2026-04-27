@@ -1,0 +1,20 @@
+
+poker6.png
+size: 205,216
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Layer 16
+  rotate: false
+  xy: 2, 2
+  size: 137, 212
+  orig: 149, 218
+  offset: 7, 6
+  index: -1
+Miền Nam
+  rotate: true
+  xy: 141, 36
+  size: 178, 62
+  orig: 330, 91
+  offset: 76, 7
+  index: -1

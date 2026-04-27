@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "dc85479b-5950-4863-bba2-ca3615b922a8",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 649,
+  "height": 654,
+  "platformSettings": {},
+  "subMetas": {
+    "FONTVANG2-export": {
+      "ver": "1.0.6",
+      "uuid": "00ecd8f7-ecd8-4d8f-8301-22bb2f62f330",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "dc85479b-5950-4863-bba2-ca3615b922a8",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -6,
+      "offsetY": 6,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 637,
+      "height": 642,
+      "rawWidth": 649,
+      "rawHeight": 654,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

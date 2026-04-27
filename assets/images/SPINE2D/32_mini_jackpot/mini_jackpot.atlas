@@ -1,0 +1,97 @@
+
+mini_jackpot.png
+size: 1713,258
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Banner1
+  rotate: false
+  xy: 867, 24
+  size: 595, 118
+  orig: 595, 118
+  offset: 0, 0
+  index: -1
+Banner2
+  rotate: false
+  xy: 603, 96
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+Black_opacity
+  rotate: false
+  xy: 602, 38
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+FX_textshine
+  rotate: false
+  xy: 765, 144
+  size: 921, 112
+  orig: 921, 112
+  offset: 0, 0
+  index: -1
+Lightpub
+  rotate: false
+  xy: 1611, 42
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+Ribbon1
+  rotate: false
+  xy: 501, 90
+  size: 100, 166
+  orig: 100, 166
+  offset: 0, 0
+  index: -1
+Ribbon2
+  rotate: true
+  xy: 1464, 42
+  size: 100, 145
+  orig: 100, 145
+  offset: 0, 0
+  index: -1
+Ribbon3
+  rotate: false
+  xy: 765, 19
+  size: 100, 123
+  orig: 100, 123
+  offset: 0, 0
+  index: -1
+Text
+  rotate: false
+  xy: 2, 2
+  size: 497, 254
+  orig: 497, 254
+  offset: 0, 0
+  index: -1
+backlight1
+  rotate: true
+  xy: 567, 36
+  size: 52, 33
+  orig: 52, 33
+  offset: 0, 0
+  index: -1
+coin_shinecoin
+  rotate: false
+  xy: 654, 46
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+lightpub1
+  rotate: false
+  xy: 567, 8
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+shine1
+  rotate: false
+  xy: 501, 24
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1

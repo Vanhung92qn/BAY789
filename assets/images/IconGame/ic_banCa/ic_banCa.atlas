@@ -1,0 +1,181 @@
+
+ic_banCa.png
+size: 1609,334
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: true
+  xy: 1052, 2
+  size: 106, 101
+  orig: 106, 101
+  offset: 0, 0
+  index: -1
+BodyCM
+  rotate: false
+  xy: 2, 12
+  size: 248, 320
+  orig: 248, 320
+  offset: 0, 0
+  index: -1
+CaDienA
+  rotate: true
+  xy: 1338, 22
+  size: 116, 113
+  orig: 120, 113
+  offset: 0, 0
+  index: -1
+CaDienB_NhamMat
+  rotate: false
+  xy: 396, 17
+  size: 37, 18
+  orig: 120, 113
+  offset: 46, 46
+  index: -1
+CaDienC_NhauSang
+  rotate: false
+  xy: 1555, 279
+  size: 52, 53
+  orig: 60, 60
+  offset: 4, 3
+  index: -1
+DanNguc
+  rotate: true
+  xy: 1525, 7
+  size: 68, 75
+  orig: 68, 75
+  offset: 0, 0
+  index: -1
+Duoi
+  rotate: true
+  xy: 607, 12
+  size: 37, 36
+  orig: 37, 36
+  offset: 0, 0
+  index: -1
+Ef1
+  rotate: true
+  xy: 1398, 173
+  size: 159, 155
+  orig: 163, 159
+  offset: 2, 2
+  index: -1
+Ef2
+  rotate: true
+  xy: 1453, 18
+  size: 153, 70
+  orig: 204, 90
+  offset: 14, 15
+  index: -1
+Ef3
+  rotate: true
+  xy: 252, 37
+  size: 295, 150
+  orig: 326, 182
+  offset: 20, 21
+  index: -1
+Ef4
+  rotate: false
+  xy: 1204, 140
+  size: 192, 192
+  orig: 196, 196
+  offset: 2, 2
+  index: -1
+NameBanCa
+  rotate: false
+  xy: 832, 15
+  size: 218, 76
+  orig: 220, 78
+  offset: 1, 1
+  index: -1
+Sung
+  rotate: true
+  xy: 1046, 110
+  size: 222, 156
+  orig: 222, 156
+  offset: 0, 0
+  index: -1
+SungSau
+  rotate: false
+  xy: 1207, 3
+  size: 129, 135
+  orig: 129, 135
+  offset: 0, 0
+  index: -1
+TayPhaiiSau
+  rotate: true
+  xy: 435, 3
+  size: 46, 74
+  orig: 46, 74
+  offset: 0, 0
+  index: -1
+TaySungSau
+  rotate: false
+  xy: 252, 3
+  size: 40, 32
+  orig: 40, 32
+  offset: 0, 0
+  index: -1
+TayTraiSau
+  rotate: false
+  xy: 1525, 77
+  size: 56, 94
+  orig: 56, 94
+  offset: 0, 0
+  index: -1
+TayTraiTren
+  rotate: true
+  xy: 1155, 3
+  size: 105, 50
+  orig: 105, 50
+  offset: 0, 0
+  index: -1
+ThuocLa
+  rotate: false
+  xy: 345, 10
+  size: 49, 25
+  orig: 49, 25
+  offset: 0, 0
+  index: -1
+Toc
+  rotate: false
+  xy: 511, 10
+  size: 94, 39
+  orig: 95, 40
+  offset: 0, 0
+  index: -1
+VayPhai
+  rotate: true
+  xy: 324, 8
+  size: 27, 19
+  orig: 27, 19
+  offset: 0, 0
+  index: -1
+VayTrai
+  rotate: false
+  xy: 294, 7
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+khungTien
+  rotate: false
+  xy: 645, 15
+  size: 185, 34
+  orig: 185, 34
+  offset: 0, 0
+  index: -1
+nen2
+  rotate: true
+  xy: 404, 51
+  size: 281, 418
+  orig: 281, 419
+  offset: 0, 1
+  index: -1
+sd
+  rotate: true
+  xy: 824, 93
+  size: 239, 220
+  orig: 239, 236
+  offset: 0, 0
+  index: -1

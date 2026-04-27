@@ -1,0 +1,69 @@
+
+P789bay.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ps
+  rotate: false
+  xy: 1, 723
+  size: 521, 499
+  orig: 521, 499
+  offset: 0, 0
+  index: -1
+aeasd
+  rotate: false
+  xy: 524, 723
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sdawec
+  rotate: false
+  xy: 1563, 1
+  size: 399, 392
+  orig: 399, 392
+  offset: 0, 0
+  index: -1
+dsdasdaca
+  rotate: false
+  xy: 1563, 395
+  size: 332, 310
+  orig: 332, 310
+  offset: 0, 0
+  index: -1
+DEMOscasc
+  rotate: false
+  xy: 1563, 707
+  size: 293, 293
+  orig: 293, 293
+  offset: 0, 0
+  index: -1
+ADAs
+  rotate: false
+  xy: 913, 723
+  size: 173, 173
+  orig: 173, 173
+  offset: 0, 0
+  index: -1
+BACKGROUND
+  rotate: false
+  xy: 1, 1
+  size: 1560, 720
+  orig: 1560, 720
+  offset: 0, 0
+  index: -1
+sdfsasd
+  rotate: false
+  xy: 1858, 707
+  size: 161, 339
+  orig: 161, 339
+  offset: 0, 0
+  index: -1
+HOA MAI
+  rotate: false
+  xy: 726, 723
+  size: 185, 195
+  orig: 185, 195
+  offset: 0, 0
+  index: -1

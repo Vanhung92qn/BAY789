@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "3149dbb9-0c1f-4045-abbd-32a4a253cb7c",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 276,
+  "height": 446,
+  "platformSettings": {},
+  "subMetas": {
+    "9998_AKTV_Banner": {
+      "ver": "1.0.6",
+      "uuid": "f9c37f53-0321-4a93-8167-c01f4f9b11ac",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "3149dbb9-0c1f-4045-abbd-32a4a253cb7c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 276,
+      "height": 446,
+      "rawWidth": 276,
+      "rawHeight": 446,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

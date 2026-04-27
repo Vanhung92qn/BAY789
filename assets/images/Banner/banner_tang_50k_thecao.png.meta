@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "5f3257a1-e6ef-461b-8810-52da3f9afa49",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 254,
+  "height": 398,
+  "platformSettings": {},
+  "subMetas": {
+    "banner_tang_50k_thecao": {
+      "ver": "1.0.6",
+      "uuid": "46284923-1efb-40c8-820b-0d3dbbd2469a",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "5f3257a1-e6ef-461b-8810-52da3f9afa49",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 254,
+      "height": 398,
+      "rawWidth": 254,
+      "rawHeight": 398,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

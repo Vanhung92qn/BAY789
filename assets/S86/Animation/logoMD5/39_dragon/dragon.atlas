@@ -1,0 +1,293 @@
+
+dragon.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Image 1
+  rotate: true
+  xy: 346, 159
+  size: 46, 45
+  orig: 66, 57
+  offset: 10, 1
+  index: -1
+Image 11
+  rotate: false
+  xy: 347, 111
+  size: 45, 46
+  orig: 66, 57
+  offset: 11, 1
+  index: -1
+Image 13
+  rotate: false
+  xy: 300, 207
+  size: 45, 47
+  orig: 66, 57
+  offset: 11, 1
+  index: -1
+Image 3
+  rotate: true
+  xy: 347, 208
+  size: 46, 45
+  orig: 66, 57
+  offset: 10, 1
+  index: -1
+Image 5
+  rotate: false
+  xy: 299, 109
+  size: 46, 46
+  orig: 66, 57
+  offset: 10, 1
+  index: -1
+Image 7
+  rotate: false
+  xy: 252, 143
+  size: 45, 48
+  orig: 66, 57
+  offset: 11, 1
+  index: -1
+Image 9
+  rotate: false
+  xy: 299, 157
+  size: 45, 47
+  orig: 66, 57
+  offset: 11, 1
+  index: -1
+body
+  rotate: true
+  xy: 2, 13
+  size: 241, 64
+  orig: 243, 67
+  offset: 1, 1
+  index: -1
+firebird_000
+  rotate: true
+  xy: 394, 209
+  size: 45, 43
+  orig: 45, 44
+  offset: 0, 1
+  index: -1
+firebird_001
+  rotate: true
+  xy: 484, 210
+  size: 44, 43
+  orig: 45, 44
+  offset: 1, 1
+  index: -1
+firebird_002
+  rotate: true
+  xy: 393, 161
+  size: 45, 44
+  orig: 45, 44
+  offset: 0, 0
+  index: -1
+firebird_003
+  rotate: true
+  xy: 484, 164
+  size: 44, 43
+  orig: 45, 44
+  offset: 1, 1
+  index: -1
+firebird_004
+  rotate: true
+  xy: 394, 114
+  size: 45, 43
+  orig: 45, 44
+  offset: 0, 1
+  index: -1
+firebird_005
+  rotate: true
+  xy: 439, 209
+  size: 45, 43
+  orig: 45, 44
+  offset: 0, 1
+  index: -1
+firebird_006
+  rotate: true
+  xy: 529, 210
+  size: 44, 43
+  orig: 45, 44
+  offset: 1, 1
+  index: -1
+firebird_007
+  rotate: true
+  xy: 529, 164
+  size: 44, 43
+  orig: 45, 44
+  offset: 1, 1
+  index: -1
+firebird_008
+  rotate: false
+  xy: 483, 116
+  size: 44, 44
+  orig: 45, 44
+  offset: 1, 0
+  index: -1
+firebird_009
+  rotate: true
+  xy: 529, 118
+  size: 44, 43
+  orig: 45, 44
+  offset: 1, 1
+  index: -1
+firebird_010
+  rotate: true
+  xy: 439, 162
+  size: 45, 43
+  orig: 45, 44
+  offset: 0, 1
+  index: -1
+firebird_011
+  rotate: true
+  xy: 574, 210
+  size: 44, 43
+  orig: 45, 44
+  offset: 1, 1
+  index: -1
+gold
+  rotate: false
+  xy: 107, 41
+  size: 577, 66
+  orig: 579, 68
+  offset: 1, 1
+  index: -1
+head
+  rotate: false
+  xy: 68, 109
+  size: 140, 145
+  orig: 143, 147
+  offset: 1, 1
+  index: -1
+lhand
+  rotate: false
+  xy: 380, 14
+  size: 59, 25
+  orig: 61, 27
+  offset: 1, 1
+  index: -1
+light1
+  rotate: false
+  xy: 2, 2
+  size: 9, 9
+  orig: 11, 11
+  offset: 1, 1
+  index: -1
+lxu1
+  rotate: true
+  xy: 68, 23
+  size: 84, 37
+  orig: 84, 37
+  offset: 0, 0
+  index: -1
+lxu2
+  rotate: false
+  xy: 483, 15
+  size: 44, 24
+  orig: 44, 24
+  offset: 0, 0
+  index: -1
+lxu3
+  rotate: true
+  xy: 439, 115
+  size: 45, 42
+  orig: 45, 42
+  offset: 0, 0
+  index: -1
+lxu4
+  rotate: true
+  xy: 574, 165
+  size: 43, 39
+  orig: 43, 39
+  offset: 0, 0
+  index: -1
+lxu5
+  rotate: true
+  xy: 299, 6
+  size: 33, 32
+  orig: 33, 32
+  offset: 0, 0
+  index: -1
+lxu6
+  rotate: false
+  xy: 333, 8
+  size: 45, 31
+  orig: 45, 31
+  offset: 0, 0
+  index: -1
+lxu7
+  rotate: false
+  xy: 233, 5
+  size: 21, 34
+  orig: 21, 34
+  offset: 0, 0
+  index: -1
+lxu8
+  rotate: false
+  xy: 258, 206
+  size: 40, 48
+  orig: 40, 48
+  offset: 0, 0
+  index: -1
+rhand
+  rotate: false
+  xy: 210, 193
+  size: 46, 61
+  orig: 48, 64
+  offset: 1, 1
+  index: -1
+rxu1
+  rotate: false
+  xy: 107, 2
+  size: 63, 37
+  orig: 63, 37
+  offset: 0, 0
+  index: -1
+rxu2
+  rotate: true
+  xy: 172, 2
+  size: 37, 25
+  orig: 37, 25
+  offset: 0, 0
+  index: -1
+rxu3
+  rotate: true
+  xy: 574, 121
+  size: 42, 41
+  orig: 42, 41
+  offset: 0, 0
+  index: -1
+rxu4
+  rotate: false
+  xy: 256, 6
+  size: 41, 33
+  orig: 41, 33
+  offset: 0, 0
+  index: -1
+rxu5
+  rotate: false
+  xy: 199, 5
+  size: 32, 34
+  orig: 32, 34
+  offset: 0, 0
+  index: -1
+rxu6
+  rotate: false
+  xy: 441, 14
+  size: 40, 25
+  orig: 40, 25
+  offset: 0, 0
+  index: -1
+rxu7
+  rotate: true
+  xy: 68, 5
+  size: 16, 31
+  orig: 18, 33
+  offset: 1, 1
+  index: -1
+rxu8
+  rotate: false
+  xy: 210, 142
+  size: 40, 49
+  orig: 40, 49
+  offset: 0, 0
+  index: -1

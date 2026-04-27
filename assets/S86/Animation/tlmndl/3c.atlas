@@ -1,0 +1,20 @@
+
+3c.png
+size: 311,93
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 195, 2
+  size: 114, 89
+  orig: 177, 92
+  offset: 20, 0
+  index: -1
+3c
+  rotate: false
+  xy: 2, 20
+  size: 191, 71
+  orig: 195, 75
+  offset: 2, 2
+  index: -1

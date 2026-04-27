@@ -1,0 +1,69 @@
+
+toptx.png
+size: 4096,4096
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+light
+  rotate: false
+  xy: 3451, 1894
+  size: 500, 500
+  orig: 500, 500
+  offset: 0, 0
+  index: -1
+1-01
+  rotate: false
+  xy: 1901, 1
+  size: 1897, 1356
+  orig: 1897, 1356
+  offset: 0, 0
+  index: -1
+1-03
+  rotate: false
+  xy: 1, 1
+  size: 1898, 1356
+  orig: 1898, 1356
+  offset: 0, 0
+  index: -1
+1-04
+  rotate: false
+  xy: 3451, 1359
+  size: 593, 533
+  orig: 593, 533
+  offset: 0, 0
+  index: -1
+1-02
+  rotate: false
+  xy: 2809, 1359
+  size: 640, 648
+  orig: 640, 648
+  offset: 0, 0
+  index: -1
+1-05
+  rotate: false
+  xy: 1, 1984
+  size: 705, 385
+  orig: 705, 385
+  offset: 0, 0
+  index: -1
+1-07
+  rotate: false
+  xy: 1600, 1948
+  size: 767, 431
+  orig: 767, 431
+  offset: 0, 0
+  index: -1
+top-01
+  rotate: false
+  xy: 1600, 1359
+  size: 1207, 587
+  orig: 1207, 587
+  offset: 0, 0
+  index: -1
+tx-01
+  rotate: false
+  xy: 1, 1359
+  size: 1597, 623
+  orig: 1597, 623
+  offset: 0, 0
+  index: -1

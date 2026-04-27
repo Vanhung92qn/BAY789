@@ -1,0 +1,97 @@
+
+ic_tayDuKy.png
+size: 934,299
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG
+  rotate: true
+  xy: 2, 16
+  size: 281, 418
+  orig: 281, 419
+  offset: 0, 1
+  index: -1
+F2
+  rotate: false
+  xy: 877, 63
+  size: 47, 47
+  orig: 49, 49
+  offset: 1, 1
+  index: -1
+H1
+  rotate: false
+  xy: 469, 32
+  size: 26, 20
+  orig: 29, 22
+  offset: 1, 1
+  index: -1
+K1
+  rotate: true
+  xy: 422, 24
+  size: 28, 45
+  orig: 28, 45
+  offset: 0, 0
+  index: -1
+K2
+  rotate: true
+  xy: 2, 2
+  size: 12, 61
+  orig: 12, 61
+  offset: 0, 0
+  index: -1
+T1
+  rotate: true
+  xy: 758, 116
+  size: 66, 65
+  orig: 66, 67
+  offset: 0, 0
+  index: -1
+cha
+  rotate: false
+  xy: 422, 54
+  size: 152, 243
+  orig: 164, 244
+  offset: 12, 0
+  index: -1
+f1
+  rotate: false
+  xy: 576, 2
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+f3
+  rotate: false
+  xy: 877, 31
+  size: 28, 30
+  orig: 30, 32
+  offset: 1, 1
+  index: -1
+h3
+  rotate: false
+  xy: 758, 9
+  size: 36, 14
+  orig: 38, 14
+  offset: 2, 0
+  index: -1
+khungHu
+  rotate: true
+  xy: 825, 112
+  size: 185, 107
+  orig: 185, 107
+  offset: 0, 0
+  index: -1
+t2
+  rotate: true
+  xy: 758, 25
+  size: 85, 117
+  orig: 91, 120
+  offset: 6, 0
+  index: -1
+txtt
+  rotate: false
+  xy: 576, 184
+  size: 247, 113
+  orig: 254, 129
+  offset: 1, 9
+  index: -1

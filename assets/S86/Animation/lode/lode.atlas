@@ -1,0 +1,48 @@
+
+lode.png
+size: 739,576
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+XX1
+  rotate: false
+  xy: 590, 64
+  size: 147, 147
+  orig: 151, 151
+  offset: 2, 2
+  index: -1
+XX2
+  rotate: false
+  xy: 459, 9
+  size: 102, 102
+  orig: 106, 106
+  offset: 2, 2
+  index: -1
+XX3
+  rotate: false
+  xy: 348, 2
+  size: 109, 109
+  orig: 113, 113
+  offset: 2, 2
+  index: -1
+bg
+  rotate: false
+  xy: 2, 8
+  size: 344, 566
+  orig: 386, 584
+  offset: 21, 9
+  index: -1
+fx
+  rotate: false
+  xy: 348, 213
+  size: 361, 361
+  orig: 363, 363
+  offset: 1, 1
+  index: -1
+lo de
+  rotate: false
+  xy: 348, 113
+  size: 240, 98
+  orig: 240, 106
+  offset: 0, 4
+  index: -1

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "da352789-e4ad-4925-afd8-756698d8c7cf",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 260,
+  "height": 260,
+  "platformSettings": {},
+  "subMetas": {
+    "Spine_xocdia_baucua": {
+      "ver": "1.0.6",
+      "uuid": "e06ac7ca-5129-47da-a6d2-2810beabd581",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "da352789-e4ad-4925-afd8-756698d8c7cf",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 76,
+      "offsetY": -69.5,
+      "trimX": 190,
+      "trimY": 141,
+      "width": 32,
+      "height": 117,
+      "rawWidth": 260,
+      "rawHeight": 260,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

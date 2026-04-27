@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "35cc37c2-e4fd-4794-aee7-05d2353dff4a",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 41,
+  "height": 41,
+  "platformSettings": {},
+  "subMetas": {
+    "txLive_icon nguoi choi": {
+      "ver": "1.0.6",
+      "uuid": "8b5b116a-fb9d-41ce-9acd-72f2d83798e4",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "35cc37c2-e4fd-4794-aee7-05d2353dff4a",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 41,
+      "height": 41,
+      "rawWidth": 41,
+      "rawHeight": 41,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

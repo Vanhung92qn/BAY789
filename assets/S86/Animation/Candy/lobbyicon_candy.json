@@ -1,0 +1,859 @@
+{
+  "skeleton": {
+    "hash": "is72twOvdiIFMuigYZJz3ioujNY",
+    "spine": "3.6.53",
+    "width": 290,
+    "height": 256,
+    "images": "./images/"
+  },
+  "bones": [
+    { "name": "root" },
+    { "name": "candy green A", "parent": "root" },
+    { "name": "candy green", "parent": "candy green A", "x": 1, "y": 41.5 },
+    { "name": "candy green2", "parent": "root", "x": 1, "y": 41.5 },
+    { "name": "candy green light A", "parent": "candy green", "x": -8.5 },
+    { "name": "candy green light B", "parent": "candy green", "x": -1 },
+    {
+      "name": "candy green light C",
+      "parent": "candy green",
+      "x": 0.5,
+      "y": 0.5
+    },
+    { "name": "candy green light D", "parent": "candy green", "x": 2, "y": -1 },
+    {
+      "name": "candy green light E",
+      "parent": "candy green",
+      "x": 4,
+      "y": -8.5
+    },
+    {
+      "name": "candy green light F",
+      "parent": "candy green",
+      "x": 19,
+      "y": -18.5
+    },
+    { "name": "candy orange a", "parent": "root", "y": 32.79 },
+    { "name": "candy orange", "parent": "candy orange a", "x": -2, "y": -4.29 },
+    { "name": "candy orange2", "parent": "root", "x": -2, "y": 28.5 },
+    {
+      "name": "candy orange light A",
+      "parent": "candy orange",
+      "x": -12,
+      "y": 4
+    },
+    { "name": "candy orange light B", "parent": "candy orange" },
+    { "name": "candy orange light C", "parent": "candy orange", "x": 0.5 },
+    { "name": "candy orange light D", "parent": "candy orange", "x": 2 },
+    {
+      "name": "candy orange light E",
+      "parent": "candy orange",
+      "x": 2.5,
+      "y": -0.5
+    },
+    {
+      "name": "candy orange light F",
+      "parent": "candy orange",
+      "x": 10,
+      "y": -4
+    },
+    {
+      "name": "candy orange light G",
+      "parent": "candy orange",
+      "x": 18.5,
+      "y": -8
+    },
+    { "name": "candy red A", "parent": "root" },
+    { "name": "candy red", "parent": "candy red A", "x": -2.5, "y": 46.5 },
+    { "name": "candy red2 A", "parent": "root" },
+    { "name": "candy red2", "parent": "candy red2 A", "x": -2.5, "y": 46.5 },
+    {
+      "name": "candy red light A2",
+      "parent": "candy red",
+      "x": -3.5,
+      "y": 2.5
+    },
+    { "name": "candy red light B2", "parent": "candy red", "x": -2, "y": 0.5 },
+    { "name": "candy red light C2", "parent": "candy red", "x": 0.5 },
+    { "name": "candy red light D2", "parent": "candy red", "x": 0.5 },
+    { "name": "candy red light E2", "parent": "candy red", "y": -4.5 },
+    { "name": "candy red light F2", "parent": "candy red", "x": 3.5, "y": -17 },
+    {
+      "name": "candy red light G2",
+      "parent": "candy red",
+      "x": 13.5,
+      "y": -30.5
+    }
+  ],
+  "slots": [
+    {
+      "name": "candy orange",
+      "bone": "candy orange",
+      "attachment": "candy orange"
+    },
+    {
+      "name": "candy orange2",
+      "bone": "candy orange2",
+      "attachment": "candy orange"
+    },
+    {
+      "name": "candy orange light G",
+      "bone": "candy orange light G",
+      "attachment": "candy orange light G",
+      "blend": "additive"
+    },
+    {
+      "name": "candy orange light F",
+      "bone": "candy orange light F",
+      "attachment": "candy orange light F",
+      "blend": "additive"
+    },
+    {
+      "name": "candy orange light E",
+      "bone": "candy orange light E",
+      "attachment": "candy orange light E",
+      "blend": "additive"
+    },
+    {
+      "name": "candy orange light D",
+      "bone": "candy orange light D",
+      "attachment": "candy orange light D",
+      "blend": "additive"
+    },
+    {
+      "name": "candy orange light C",
+      "bone": "candy orange light C",
+      "attachment": "candy orange light C",
+      "blend": "additive"
+    },
+    {
+      "name": "candy orange light B",
+      "bone": "candy orange light B",
+      "attachment": "candy orange light B",
+      "blend": "additive"
+    },
+    {
+      "name": "candy orange light A",
+      "bone": "candy orange light A",
+      "attachment": "candy orange light A",
+      "blend": "additive"
+    },
+    {
+      "name": "candy green",
+      "bone": "candy green",
+      "attachment": "candy green"
+    },
+    {
+      "name": "candy green2",
+      "bone": "candy green2",
+      "attachment": "candy green"
+    },
+    {
+      "name": "candy green light F",
+      "bone": "candy green light F",
+      "attachment": "candy green light F",
+      "blend": "additive"
+    },
+    {
+      "name": "candy green light E",
+      "bone": "candy green light E",
+      "attachment": "candy green light E",
+      "blend": "additive"
+    },
+    {
+      "name": "candy green light D",
+      "bone": "candy green light D",
+      "attachment": "candy green light D",
+      "blend": "additive"
+    },
+    {
+      "name": "candy green light C",
+      "bone": "candy green light C",
+      "attachment": "candy green light C",
+      "blend": "additive"
+    },
+    {
+      "name": "candy green light B",
+      "bone": "candy green light B",
+      "attachment": "candy green light B",
+      "blend": "additive"
+    },
+    {
+      "name": "candy green light A",
+      "bone": "candy green light A",
+      "attachment": "candy green light A",
+      "blend": "additive"
+    },
+    { "name": "candy red", "bone": "candy red", "attachment": "candy red" },
+    { "name": "candy red2", "bone": "candy red2", "attachment": "candy red" },
+    {
+      "name": "candy red light G2",
+      "bone": "candy red light G2",
+      "attachment": "candy red light G",
+      "blend": "additive"
+    },
+    {
+      "name": "candy red light F2",
+      "bone": "candy red light F2",
+      "attachment": "candy red light F",
+      "blend": "additive"
+    },
+    {
+      "name": "candy red light E2",
+      "bone": "candy red light E2",
+      "attachment": "candy red light E",
+      "blend": "additive"
+    },
+    {
+      "name": "candy red light D2",
+      "bone": "candy red light D2",
+      "attachment": "candy red light D",
+      "blend": "additive"
+    },
+    {
+      "name": "candy red light C2",
+      "bone": "candy red light C2",
+      "attachment": "candy red light C",
+      "blend": "additive"
+    },
+    {
+      "name": "candy red light B2",
+      "bone": "candy red light B2",
+      "attachment": "candy red light B",
+      "blend": "additive"
+    },
+    {
+      "name": "candy red light A2",
+      "bone": "candy red light A2",
+      "attachment": "candy red light A",
+      "blend": "additive"
+    }
+  ],
+  "skins": {
+    "default": {
+      "candy green": { "candy green": { "width": 154, "height": 157 } },
+      "candy green light A": {
+        "candy green light A": { "width": 125, "height": 145 }
+      },
+      "candy green light B": {
+        "candy green light B": { "width": 140, "height": 145 }
+      },
+      "candy green light C": {
+        "candy green light C": { "width": 141, "height": 144 }
+      },
+      "candy green light D": {
+        "candy green light D": { "width": 138, "height": 141 }
+      },
+      "candy green light E": {
+        "candy green light E": { "width": 132, "height": 126 }
+      },
+      "candy green light F": {
+        "candy green light F": { "width": 102, "height": 106 }
+      },
+      "candy green2": { "candy green": { "width": 154, "height": 157 } },
+      "candy orange": { "candy orange": { "width": 160, "height": 153 } },
+      "candy orange light A": {
+        "candy orange light A": { "width": 124, "height": 131 }
+      },
+      "candy orange light B": {
+        "candy orange light B": { "width": 148, "height": 139 }
+      },
+      "candy orange light C": {
+        "candy orange light C": { "width": 147, "height": 139 }
+      },
+      "candy orange light D": {
+        "candy orange light D": { "width": 142, "height": 139 }
+      },
+      "candy orange light E": {
+        "candy orange light E": { "width": 141, "height": 138 }
+      },
+      "candy orange light F": {
+        "candy orange light F": { "width": 126, "height": 131 }
+      },
+      "candy orange light G": {
+        "candy orange light G": { "width": 109, "height": 123 }
+      },
+      "candy orange2": { "candy orange": { "width": 160, "height": 153 } },
+      "candy red": { "candy red": { "width": 151, "height": 185 } },
+      "candy red light A2": {
+        "candy red light A": { "width": 132, "height": 166 }
+      },
+      "candy red light B2": {
+        "candy red light B": { "width": 135, "height": 170 }
+      },
+      "candy red light C2": {
+        "candy red light C": { "width": 138, "height": 171 }
+      },
+      "candy red light D2": {
+        "candy red light D": { "width": 138, "height": 171 }
+      },
+      "candy red light E2": {
+        "candy red light E": { "width": 137, "height": 162 }
+      },
+      "candy red light F2": {
+        "candy red light F": { "width": 130, "height": 137 }
+      },
+      "candy red light G2": {
+        "candy red light G": { "width": 110, "height": 110 }
+      },
+      "candy red2": { "candy red": { "width": 151, "height": 185 } }
+    }
+  },
+  "animations": {
+    "Idle": {
+      "slots": {
+        "candy green": {
+          "color": [
+            { "time": 4.1632, "color": "ffffffff" },
+            { "time": 4.4412, "color": "ffffff00", "curve": "stepped" },
+            { "time": 4.9966, "color": "ffffff00" }
+          ]
+        },
+        "candy green2": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 4.1667, "color": "ffffff00" },
+            { "time": 4.5, "color": "ffffffff", "curve": "stepped" },
+            { "time": 5, "color": "ffffffff" }
+          ]
+        },
+        "candy green light A": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 1.6674, "color": "ffffff00" },
+            { "time": 1.7705, "color": "ffffffff" },
+            { "time": 1.9781, "color": "ffffff00" }
+          ]
+        },
+        "candy green light B": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 1.6674, "color": "ffffff00", "curve": "stepped" },
+            { "time": 1.7705, "color": "ffffff00" },
+            { "time": 1.8743, "color": "ffffffff" },
+            { "time": 2.0816, "color": "ffffff00" }
+          ]
+        },
+        "candy green light C": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 1.6674, "color": "ffffff00", "curve": "stepped" },
+            { "time": 1.8743, "color": "ffffff00" },
+            { "time": 1.9781, "color": "ffffffff" },
+            { "time": 2.185, "color": "ffffff00" }
+          ]
+        },
+        "candy green light D": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 1.6674, "color": "ffffff00", "curve": "stepped" },
+            { "time": 1.9781, "color": "ffffff00" },
+            { "time": 2.0816, "color": "ffffffff" },
+            { "time": 2.2886, "color": "ffffff00" }
+          ]
+        },
+        "candy green light E": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 1.6674, "color": "ffffff00", "curve": "stepped" },
+            { "time": 2.0816, "color": "ffffff00" },
+            { "time": 2.185, "color": "ffffffff" },
+            { "time": 2.3917, "color": "ffffff00" }
+          ]
+        },
+        "candy green light F": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 1.6674, "color": "ffffff00", "curve": "stepped" },
+            { "time": 2.185, "color": "ffffff00" },
+            { "time": 2.2886, "color": "ffffffff" },
+            { "time": 2.4951, "color": "ffffff00" }
+          ]
+        },
+        "candy orange": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 1.3333, "color": "ffffff00" },
+            { "time": 1.6667, "color": "ffffffff", "curve": "stepped" },
+            { "time": 2.5, "color": "ffffffff" }
+          ]
+        },
+        "candy orange2": {
+          "color": [
+            { "time": 0, "color": "ffffffff", "curve": "stepped" },
+            {
+              "time": 0.6667,
+              "color": "ffffffff",
+              "curve": [0.149, 0.6, 0.75, 1]
+            },
+            { "time": 1, "color": "ffffff00", "curve": "stepped" },
+            { "time": 1.6667, "color": "ffffff00" }
+          ]
+        },
+        "candy orange light A": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 3.3096, "color": "ffffff00" },
+            { "time": 3.393, "color": "ffffffff" },
+            { "time": 3.5601, "color": "ffffff00" }
+          ]
+        },
+        "candy orange light B": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 3.3096, "color": "ffffff00", "curve": "stepped" },
+            { "time": 3.393, "color": "ffffff00" },
+            { "time": 3.4766, "color": "ffffffff" },
+            { "time": 3.6436, "color": "ffffff00" }
+          ]
+        },
+        "candy orange light C": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 3.3096, "color": "ffffff00", "curve": "stepped" },
+            { "time": 3.4766, "color": "ffffff00" },
+            { "time": 3.5601, "color": "ffffffff" },
+            { "time": 3.7272, "color": "ffffff00" }
+          ]
+        },
+        "candy orange light D": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 3.3096, "color": "ffffff00", "curve": "stepped" },
+            { "time": 3.5601, "color": "ffffff00" },
+            { "time": 3.6436, "color": "ffffffff" },
+            { "time": 3.8107, "color": "ffffff00" }
+          ]
+        },
+        "candy orange light E": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 3.3096, "color": "ffffff00", "curve": "stepped" },
+            { "time": 3.6436, "color": "ffffff00" },
+            { "time": 3.7272, "color": "ffffffff" },
+            { "time": 3.8936, "color": "ffffff00" }
+          ]
+        },
+        "candy orange light F": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 3.3096, "color": "ffffff00", "curve": "stepped" },
+            { "time": 3.7272, "color": "ffffff00" },
+            { "time": 3.8107, "color": "ffffffff" },
+            { "time": 3.9774, "color": "ffffff00" }
+          ]
+        },
+        "candy orange light G": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 3.3096, "color": "ffffff00", "curve": "stepped" },
+            { "time": 3.8107, "color": "ffffff00" },
+            { "time": 3.8936, "color": "ffffffff" },
+            { "time": 4.0611, "color": "ffffff00" }
+          ]
+        },
+        "candy red": {
+          "color": [
+            { "time": 0, "color": "ffffffff", "curve": "stepped" },
+            { "time": 0.8268, "color": "ffffffff", "curve": "stepped" },
+            { "time": 2.4934, "color": "ffffffff" },
+            { "time": 2.7706, "color": "ffffff00" }
+          ]
+        },
+        "candy red2": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 2.5, "color": "ffffff00" },
+            { "time": 3, "color": "ffffffff", "curve": "stepped" },
+            { "time": 3.3284, "color": "ffffffff", "curve": "stepped" },
+            { "time": 4.1672, "color": "ffffffff" }
+          ]
+        },
+        "candy red light A2": {
+          "color": [
+            { "time": 0, "color": "ffffff00" },
+            { "time": 0.0927, "color": "ffffffff" },
+            { "time": 0.2763, "color": "ffffff00" }
+          ]
+        },
+        "candy red light B2": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 0.0927, "color": "ffffff00" },
+            { "time": 0.1843, "color": "ffffffff" },
+            { "time": 0.3684, "color": "ffffff00" }
+          ]
+        },
+        "candy red light C2": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 0.1843, "color": "ffffff00" },
+            { "time": 0.2763, "color": "ffffffff" },
+            { "time": 0.4621, "color": "ffffff00" }
+          ]
+        },
+        "candy red light D2": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 0.2763, "color": "ffffff00" },
+            { "time": 0.3684, "color": "ffffffff" },
+            { "time": 0.5525, "color": "ffffff00" }
+          ]
+        },
+        "candy red light E2": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 0.3684, "color": "ffffff00" },
+            { "time": 0.4621, "color": "ffffffff" },
+            { "time": 0.6447, "color": "ffffff00" }
+          ]
+        },
+        "candy red light F2": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 0.4621, "color": "ffffff00" },
+            { "time": 0.5525, "color": "ffffffff" },
+            { "time": 0.7368, "color": "ffffff00" }
+          ]
+        },
+        "candy red light G2": {
+          "color": [
+            { "time": 0, "color": "ffffff00", "curve": "stepped" },
+            { "time": 0.5525, "color": "ffffff00" },
+            { "time": 0.6447, "color": "ffffffff" },
+            { "time": 0.8288, "color": "ffffff00" }
+          ]
+        }
+      },
+      "bones": {
+        "candy green": {
+          "rotate": [
+            { "time": 0, "angle": 17.38, "curve": "stepped" },
+            { "time": 0.8333, "angle": 17.38, "curve": [0.149, 0.6, 0.75, 1] },
+            { "time": 1.6632, "angle": 1.45, "curve": "stepped" },
+            { "time": 2.4966, "angle": 1.45, "curve": [0.149, 0.6, 0.75, 1] },
+            { "time": 3.3299, "angle": -13.64, "curve": "stepped" },
+            { "time": 4.1632, "angle": -13.64 }
+          ],
+          "translate": [
+            {
+              "time": 0,
+              "x": -85.79,
+              "y": -33.67,
+              "curve": [0.271, 0.34, 0.607, 0.68]
+            },
+            {
+              "time": 0.4,
+              "x": -85.79,
+              "y": -11.72,
+              "curve": [0.271, 0.34, 0.607, 0.68]
+            },
+            {
+              "time": 0.8333,
+              "x": -85.79,
+              "y": -33.67,
+              "curve": [0.271, 0.34, 0.607, 0.68]
+            },
+            { "time": 1.6632, "x": -0.91, "y": 9.9, "curve": "stepped" },
+            {
+              "time": 2.4966,
+              "x": -0.91,
+              "y": 9.9,
+              "curve": [0.149, 0.6, 0.75, 1]
+            },
+            { "time": 3.3299, "x": 84.14, "y": -28.44, "curve": "stepped" },
+            { "time": 4.1632, "x": 84.14, "y": -28.44 }
+          ],
+          "scale": [
+            { "time": 0, "x": 0.741, "y": 0.741, "curve": "stepped" },
+            {
+              "time": 0.8333,
+              "x": 0.741,
+              "y": 0.741,
+              "curve": [0.149, 0.6, 0.75, 1]
+            },
+            { "time": 1.6632, "x": 1.143, "y": 1.143, "curve": "stepped" },
+            {
+              "time": 2.4966,
+              "x": 1.143,
+              "y": 1.143,
+              "curve": [0.149, 0.6, 0.75, 1]
+            },
+            { "time": 3.3299, "x": 0.741, "y": 0.741, "curve": "stepped" },
+            { "time": 4.1632, "x": 0.741, "y": 0.741 }
+          ]
+        },
+        "candy orange": {
+          "rotate": [
+            { "time": 0, "angle": 17.9, "curve": "stepped" },
+            { "time": 1.6667, "angle": 17.9, "curve": "stepped" },
+            { "time": 2.5, "angle": 17.9, "curve": [0.15, 0.6, 0.75, 1] },
+            { "time": 3.3333, "angle": 1.47, "curve": "stepped" },
+            { "time": 4.1667, "angle": 1.47, "curve": [0.151, 0.61, 0.75, 1] },
+            { "time": 5, "angle": -21.83 }
+          ],
+          "translate": [
+            { "time": 0, "x": -71.94, "y": -19.82, "curve": "stepped" },
+            {
+              "time": 0.8333,
+              "x": -71.94,
+              "y": -19.82,
+              "curve": [0.16, 0.42, 0.57, 0.76]
+            },
+            {
+              "time": 1.2667,
+              "x": -71.94,
+              "y": 3.35,
+              "curve": [0.376, 0.64, 0.766, 1]
+            },
+            {
+              "time": 1.6667,
+              "x": -71.94,
+              "y": -19.82,
+              "curve": [0.16, 0.42, 0.57, 0.76]
+            },
+            {
+              "time": 2.1,
+              "x": -71.94,
+              "y": 3.35,
+              "curve": [0.376, 0.64, 0.766, 1]
+            },
+            {
+              "time": 2.5,
+              "x": -71.94,
+              "y": -19.82,
+              "curve": [0.15, 0.6, 0.75, 1]
+            },
+            { "time": 3.3333, "x": -1.26, "y": 23.31, "curve": "stepped" },
+            {
+              "time": 4.1667,
+              "x": -1.26,
+              "y": 23.31,
+              "curve": [0.151, 0.61, 0.75, 1]
+            },
+            { "time": 5, "x": 72.54, "y": -19.82 }
+          ],
+          "scale": [
+            { "time": 0, "x": 0.774, "y": 0.774, "curve": "stepped" },
+            { "time": 1.6667, "x": 0.774, "y": 0.774, "curve": "stepped" },
+            {
+              "time": 2.5,
+              "x": 0.774,
+              "y": 0.774,
+              "curve": [0.15, 0.6, 0.75, 1]
+            },
+            { "time": 3.3333, "x": 1.124, "y": 1.124, "curve": "stepped" },
+            {
+              "time": 4.1667,
+              "x": 1.124,
+              "y": 1.124,
+              "curve": [0.151, 0.61, 0.75, 1]
+            },
+            { "time": 5, "x": 0.774, "y": 0.774 }
+          ]
+        },
+        "candy red": {
+          "rotate": [
+            { "time": 0, "angle": 0, "curve": "stepped" },
+            { "time": 0.8268, "angle": 0, "curve": [0.149, 0.6, 0.75, 1] },
+            { "time": 1.6601, "angle": -11.75, "curve": "stepped" },
+            { "time": 2.4934, "angle": -11.75 }
+          ],
+          "translate": [
+            { "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+            { "time": 0.8268, "x": 0, "y": 0, "curve": [0.149, 0.6, 0.75, 1] },
+            { "time": 1.6601, "x": 89.12, "y": -29.71, "curve": "stepped" },
+            { "time": 2.4934, "x": 89.12, "y": -29.71 }
+          ],
+          "scale": [
+            { "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+            { "time": 0.8268, "x": 1, "y": 1, "curve": [0.149, 0.6, 0.75, 1] },
+            { "time": 1.6601, "x": 0.723, "y": 0.723, "curve": "stepped" },
+            { "time": 2.4934, "x": 0.723, "y": 0.723 }
+          ]
+        },
+        "candy orange2": {
+          "rotate": [{ "time": 0, "angle": -21.83 }],
+          "translate": [{ "time": 0, "x": 72.54, "y": -19.82 }],
+          "scale": [{ "time": 0, "x": 0.774, "y": 0.774 }]
+        },
+        "candy red2": {
+          "rotate": [
+            { "time": 0, "angle": 25.67, "curve": "stepped" },
+            { "time": 3.3333, "angle": 25.67, "curve": "stepped" },
+            { "time": 4.1672, "angle": 25.67, "curve": [0.166, 0.6, 0.75, 1] },
+            { "time": 5.0005, "angle": 0 }
+          ],
+          "translate": [
+            { "time": 0, "x": -85.78, "y": -29.71, "curve": "stepped" },
+            {
+              "time": 2.5,
+              "x": -85.78,
+              "y": -29.71,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 2.9333,
+              "x": -85.78,
+              "y": -11.42,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.3333,
+              "x": -85.78,
+              "y": -29.71,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 3.7667,
+              "x": -85.78,
+              "y": -11.42,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 4.1672,
+              "x": -85.78,
+              "y": -29.71,
+              "curve": [0.152, 0.6, 0.75, 1]
+            },
+            { "time": 5.0005, "x": 0, "y": 0 }
+          ],
+          "scale": [
+            { "time": 0, "x": 0.723, "y": 0.723, "curve": "stepped" },
+            { "time": 3.3333, "x": 0.723, "y": 0.723, "curve": "stepped" },
+            {
+              "time": 4.1672,
+              "x": 0.723,
+              "y": 0.723,
+              "curve": [0.166, 0.6, 0.75, 1]
+            },
+            { "time": 5.0005, "x": 1, "y": 1 }
+          ]
+        },
+        "candy green2": {
+          "rotate": [{ "time": 0, "angle": 17.38 }],
+          "translate": [
+            { "time": 0, "x": -85.79, "y": -33.67, "curve": "stepped" },
+            {
+              "time": 4.1667,
+              "x": -85.79,
+              "y": -33.67,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            {
+              "time": 4.6,
+              "x": -85.79,
+              "y": -12.04,
+              "curve": [0.25, 0, 0.75, 1]
+            },
+            { "time": 5, "x": -85.79, "y": -33.67 }
+          ],
+          "scale": [{ "time": 0, "x": 0.741, "y": 0.741 }]
+        },
+        "candy orange a": {
+          "rotate": [
+            { "time": 0, "angle": 0, "curve": "stepped" },
+            { "time": 3.3333, "angle": 0, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 3.5, "angle": 5.64, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 3.6667, "angle": -6.05, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 3.8333, "angle": 5.64, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 4, "angle": -6.05, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 4.1667, "angle": 0 }
+          ]
+        },
+        "candy green A": {
+          "rotate": [
+            { "time": 0, "angle": 0, "curve": "stepped" },
+            { "time": 1.6667, "angle": 0, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 1.8333, "angle": 5.64, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 2, "angle": -6.05, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 2.1667, "angle": 5.64, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 2.3333, "angle": -6.05, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 2.5, "angle": 0 }
+          ]
+        },
+        "candy red2 A": { "rotate": [{ "time": 0, "angle": 0 }] },
+        "candy red A": {
+          "rotate": [
+            { "time": 0, "angle": 0, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 0.1667, "angle": 5.64, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 0.3333, "angle": -6.05, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 0.5, "angle": 5.64, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 0.6667, "angle": -6.05, "curve": [0.25, 0, 0.75, 1] },
+            { "time": 0.8333, "angle": 0 }
+          ]
+        }
+      },
+      "drawOrder": [
+        {
+          "time": 0,
+          "offsets": [
+            { "slot": "candy green", "offset": -3 },
+            { "slot": "candy red", "offset": -10 }
+          ]
+        },
+        {
+          "time": 0.6667,
+          "offsets": [
+            { "slot": "candy green", "offset": -2 },
+            { "slot": "candy red", "offset": -11 }
+          ]
+        },
+        {
+          "time": 1.6632,
+          "offsets": [
+            { "slot": "candy green", "offset": -2 },
+            { "slot": "candy red", "offset": -12 }
+          ]
+        },
+        {
+          "time": 2.4966,
+          "offsets": [
+            { "slot": "candy red", "offset": -11 },
+            { "slot": "candy red2", "offset": -18 }
+          ]
+        },
+        {
+          "time": 2.7745,
+          "offsets": [
+            { "slot": "candy red", "offset": -11 },
+            { "slot": "candy red2", "offset": -18 }
+          ]
+        },
+        {
+          "time": 3.052,
+          "offsets": [
+            { "slot": "candy green", "offset": -8 },
+            { "slot": "candy red", "offset": -10 },
+            { "slot": "candy red2", "offset": -18 }
+          ]
+        },
+        {
+          "time": 3.3299,
+          "offsets": [
+            { "slot": "candy green", "offset": -8 },
+            { "slot": "candy red", "offset": -9 },
+            { "slot": "candy red2", "offset": -18 }
+          ]
+        },
+        {
+          "time": 4.1632,
+          "offsets": [
+            { "slot": "candy green", "offset": -7 },
+            { "slot": "candy green2", "offset": -10 },
+            { "slot": "candy red", "offset": -8 },
+            { "slot": "candy red2", "offset": -17 }
+          ]
+        },
+        {
+          "time": 4.4412,
+          "offsets": [
+            { "slot": "candy green", "offset": -6 },
+            { "slot": "candy green2", "offset": -10 },
+            { "slot": "candy red", "offset": -8 },
+            { "slot": "candy red2", "offset": -16 }
+          ]
+        }
+      ]
+    }
+  }
+}

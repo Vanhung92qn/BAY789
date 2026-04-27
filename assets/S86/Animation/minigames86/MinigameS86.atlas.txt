@@ -1,0 +1,27 @@
+
+MinigameS86.png
+size: 893,565
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+VAL
+  rotate: false
+  xy: 2, 2
+  size: 642, 561
+  orig: 642, 561
+  offset: 0, 0
+  index: -1
+icon_miniGame
+  rotate: true
+  xy: 646, 162
+  size: 153, 129
+  orig: 153, 129
+  offset: 0, 0
+  index: -1
+sang
+  rotate: true
+  xy: 646, 317
+  size: 246, 245
+  orig: 246, 245
+  offset: 0, 0
+  index: -1

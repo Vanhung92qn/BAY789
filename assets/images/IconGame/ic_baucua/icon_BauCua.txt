@@ -1,0 +1,62 @@
+
+icon_BauCua.png
+size: 1226,309
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Brightness/Contrast 1
+  rotate: true
+  xy: 2, 2
+  size: 305, 485
+  orig: 334, 485
+  offset: 0, 0
+  index: -1
+Cua
+  rotate: false
+  xy: 909, 79
+  size: 179, 87
+  orig: 185, 92
+  offset: 3, 3
+  index: -1
+Group 2
+  rotate: false
+  xy: 909, 168
+  size: 205, 139
+  orig: 207, 141
+  offset: 1, 1
+  index: -1
+Layer 2 copy
+  rotate: false
+  xy: 984, 25
+  size: 57, 52
+  orig: 59, 55
+  offset: 1, 2
+  index: -1
+Layer 2 copy 2
+  rotate: false
+  xy: 909, 5
+  size: 73, 72
+  orig: 75, 75
+  offset: 1, 1
+  index: -1
+Layer 9
+  rotate: true
+  xy: 1090, 28
+  size: 101, 102
+  orig: 104, 105
+  offset: 2, 2
+  index: -1
+bau
+  rotate: true
+  xy: 1116, 131
+  size: 176, 108
+  orig: 182, 113
+  offset: 3, 3
+  index: -1
+bgTren
+  rotate: true
+  xy: 489, 26
+  size: 281, 418
+  orig: 281, 419
+  offset: 0, 1
+  index: -1

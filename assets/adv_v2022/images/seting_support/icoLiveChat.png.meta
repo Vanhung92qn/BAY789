@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "acd907b9-1b00-4ebb-b16f-845efb3178b1",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 167,
+  "height": 64,
+  "platformSettings": {},
+  "subMetas": {
+    "icoLiveChat": {
+      "ver": "1.0.6",
+      "uuid": "1d16dc3c-b0f7-4376-a54d-45880c4650ed",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "acd907b9-1b00-4ebb-b16f-845efb3178b1",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 167,
+      "height": 64,
+      "rawWidth": 167,
+      "rawHeight": 64,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

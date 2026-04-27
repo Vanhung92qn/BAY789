@@ -1,0 +1,293 @@
+
+animation_olympus1.png
+size: 1525,1507
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+13
+  rotate: false
+  xy: 2, 1070
+  size: 288, 435
+  orig: 290, 436
+  offset: 1, 0
+  index: -1
+Comp 1/1 (10)
+  rotate: true
+  xy: 292, 1003
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (11)
+  rotate: true
+  xy: 594, 1003
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (12)
+  rotate: true
+  xy: 896, 1003
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (13)
+  rotate: false
+  xy: 318, 499
+  size: 199, 300
+  orig: 200, 300
+  offset: 1, 0
+  index: -1
+Comp 1/1 (14)
+  rotate: false
+  xy: 720, 499
+  size: 198, 300
+  orig: 200, 300
+  offset: 2, 0
+  index: -1
+Comp 1/1 (15)
+  rotate: true
+  xy: 1198, 1003
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (16)
+  rotate: false
+  xy: 920, 499
+  size: 198, 300
+  orig: 200, 300
+  offset: 2, 0
+  index: -1
+Comp 1/1 (17)
+  rotate: true
+  xy: 287, 801
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (18)
+  rotate: true
+  xy: 589, 801
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (19)
+  rotate: true
+  xy: 891, 801
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (2)
+  rotate: false
+  xy: 292, 1205
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (20)
+  rotate: true
+  xy: 1193, 801
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (21)
+  rotate: false
+  xy: 519, 499
+  size: 199, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (22)
+  rotate: false
+  xy: 1120, 499
+  size: 197, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (23)
+  rotate: false
+  xy: 1319, 499
+  size: 195, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (24)
+  rotate: false
+  xy: 204, 145
+  size: 195, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (25)
+  rotate: false
+  xy: 1186, 197
+  size: 193, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (26)
+  rotate: true
+  xy: 401, 6
+  size: 189, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (27)
+  rotate: true
+  xy: 703, 2
+  size: 193, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (28)
+  rotate: false
+  xy: 401, 197
+  size: 195, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (29)
+  rotate: false
+  xy: 598, 197
+  size: 194, 300
+  orig: 200, 300
+  offset: 2, 0
+  index: -1
+Comp 1/1 (3)
+  rotate: false
+  xy: 2, 450
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (30)
+  rotate: true
+  xy: 1005, 2
+  size: 193, 300
+  orig: 200, 300
+  offset: 3, 0
+  index: -1
+Comp 1/1 (31)
+  rotate: false
+  xy: 794, 197
+  size: 194, 300
+  orig: 200, 300
+  offset: 3, 0
+  index: -1
+Comp 1/1 (32)
+  rotate: false
+  xy: 990, 197
+  size: 194, 300
+  orig: 200, 300
+  offset: 3, 0
+  index: -1
+Comp 1/1 (4)
+  rotate: false
+  xy: 494, 1205
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (5)
+  rotate: false
+  xy: 2, 148
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (6)
+  rotate: false
+  xy: 696, 1205
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (7)
+  rotate: false
+  xy: 898, 1205
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (8)
+  rotate: false
+  xy: 1100, 1205
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+Comp 1/1 (9)
+  rotate: false
+  xy: 1302, 1205
+  size: 200, 300
+  orig: 200, 300
+  offset: 0, 0
+  index: -1
+EF/elip
+  rotate: false
+  xy: 116, 98
+  size: 48, 48
+  orig: 50, 50
+  offset: 1, 1
+  index: -1
+Khieng tay
+  rotate: false
+  xy: 2, 24
+  size: 112, 122
+  orig: 112, 122
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 752
+  size: 283, 316
+  orig: 283, 316
+  offset: 0, 0
+  index: -1
+mui
+  rotate: true
+  xy: 1504, 1487
+  size: 18, 19
+  orig: 18, 21
+  offset: 0, 0
+  index: -1
+rau
+  rotate: false
+  xy: 1381, 401
+  size: 81, 96
+  orig: 81, 101
+  offset: 0, 0
+  index: -1
+ria
+  rotate: false
+  xy: 1464, 471
+  size: 59, 26
+  orig: 59, 27
+  offset: 0, 1
+  index: -1
+toc1
+  rotate: false
+  xy: 318, 455
+  size: 56, 42
+  orig: 56, 42
+  offset: 0, 0
+  index: -1
+toc2
+  rotate: true
+  xy: 1307, 120
+  size: 75, 53
+  orig: 75, 53
+  offset: 0, 0
+  index: -1
+zeus
+  rotate: true
+  xy: 204, 447
+  size: 303, 112
+  orig: 303, 404
+  offset: 0, 0
+  index: -1

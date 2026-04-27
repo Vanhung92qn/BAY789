@@ -1,0 +1,27 @@
+
+BannerS86CLUB.png
+size: 628,242
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+elight
+  rotate: false
+  xy: 350, 187
+  size: 109, 43
+  orig: 109, 43
+  offset: 0, 0
+  index: -1
+longlight
+  rotate: false
+  xy: 2, 232
+  size: 624, 8
+  orig: 624, 8
+  offset: 0, 0
+  index: -1
+vienbanner
+  rotate: true
+  xy: 2, 2
+  size: 228, 346
+  orig: 228, 346
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "39a694d6-94b0-427f-bc00-ff926ae4bc7c",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1916,
+  "height": 480,
+  "platformSettings": {},
+  "subMetas": {
+    "Aviator tach file": {
+      "ver": "1.0.6",
+      "uuid": "977e7e5f-1033-4bff-9d05-e3bbabbfa7d1",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "39a694d6-94b0-427f-bc00-ff926ae4bc7c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 1911,
+      "height": 476,
+      "rawWidth": 1916,
+      "rawHeight": 480,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

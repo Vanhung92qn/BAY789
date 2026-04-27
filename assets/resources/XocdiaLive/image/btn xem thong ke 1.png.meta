@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "083f5b43-84ac-4937-b1fe-db5ab6d4a6ce",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 154,
+  "height": 45,
+  "platformSettings": {},
+  "subMetas": {
+    "btn xem thong ke 1": {
+      "ver": "1.0.6",
+      "uuid": "609ef9cd-6fb9-499e-b916-dac3c8a255bd",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "083f5b43-84ac-4937-b1fe-db5ab6d4a6ce",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 154,
+      "height": 45,
+      "rawWidth": 154,
+      "rawHeight": 45,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

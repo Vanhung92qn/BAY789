@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "c3a71320-5348-4793-9f64-e7ee478c3780",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 919,
+  "height": 541,
+  "platformSettings": {},
+  "subMetas": {
+    "casino": {
+      "ver": "1.0.6",
+      "uuid": "d7010f59-a9fe-4aee-a0e7-88c356c8d001",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "c3a71320-5348-4793-9f64-e7ee478c3780",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 915,
+      "height": 537,
+      "rawWidth": 919,
+      "rawHeight": 541,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

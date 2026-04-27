@@ -1,0 +1,97 @@
+
+Vongquay.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Back Glow
+  rotate: false
+  xy: 2, 96
+  size: 136, 142
+  orig: 136, 142
+  offset: 0, 0
+  index: -1
+Base
+  rotate: false
+  xy: 93, 9
+  size: 84, 85
+  orig: 84, 85
+  offset: 0, 0
+  index: -1
+Elip Glow
+  rotate: false
+  xy: 2, 2
+  size: 89, 92
+  orig: 89, 92
+  offset: 0, 0
+  index: -1
+Glow
+  rotate: true
+  xy: 441, 125
+  size: 113, 54
+  orig: 113, 54
+  offset: 0, 0
+  index: -1
+Glow Ring 1
+  rotate: false
+  xy: 288, 119
+  size: 151, 119
+  orig: 151, 119
+  offset: 0, 0
+  index: -1
+Glow Ring 2
+  rotate: false
+  xy: 140, 111
+  size: 146, 127
+  orig: 146, 127
+  offset: 0, 0
+  index: -1
+Star 1
+  rotate: false
+  xy: 497, 224
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+Star 2
+  rotate: false
+  xy: 403, 98
+  size: 19, 19
+  orig: 19, 19
+  offset: 0, 0
+  index: -1
+Star 3
+  rotate: false
+  xy: 353, 95
+  size: 23, 22
+  orig: 23, 22
+  offset: 0, 0
+  index: -1
+Star 4
+  rotate: false
+  xy: 140, 96
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+Star 5
+  rotate: false
+  xy: 424, 99
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+Star 6
+  rotate: false
+  xy: 378, 95
+  size: 23, 22
+  orig: 23, 22
+  offset: 0, 0
+  index: -1
+VQMM
+  rotate: false
+  xy: 288, 99
+  size: 63, 18
+  orig: 63, 18
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "41184b25-75bc-4446-b720-11110726f495",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 300,
+  "height": 443,
+  "platformSettings": {},
+  "subMetas": {
+    "csgo": {
+      "ver": "1.0.6",
+      "uuid": "7b2d0142-4d5e-4f51-a4e2-91b373ec05e2",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "41184b25-75bc-4446-b720-11110726f495",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1.5,
+      "offsetY": 0.5,
+      "trimX": 11,
+      "trimY": 12,
+      "width": 281,
+      "height": 418,
+      "rawWidth": 300,
+      "rawHeight": 443,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,90 @@
+
+baucua.png
+size: 1215,348
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bat
+  rotate: true
+  xy: 890, 202
+  size: 144, 149
+  orig: 146, 154
+  offset: 1, 4
+  index: -1
+bau
+  rotate: false
+  xy: 1041, 139
+  size: 140, 80
+  orig: 142, 82
+  offset: 1, 1
+  index: -1
+bg
+  rotate: true
+  xy: 2, 2
+  size: 344, 566
+  orig: 386, 584
+  offset: 21, 9
+  index: -1
+c1
+  rotate: false
+  xy: 1089, 16
+  size: 59, 59
+  orig: 61, 61
+  offset: 1, 1
+  index: -1
+c2
+  rotate: false
+  xy: 1162, 35
+  size: 43, 54
+  orig: 45, 56
+  offset: 1, 1
+  index: -1
+c3
+  rotate: false
+  xy: 1162, 91
+  size: 51, 46
+  orig: 53, 48
+  offset: 1, 1
+  index: -1
+cua
+  rotate: true
+  xy: 1003, 16
+  size: 121, 84
+  orig: 124, 86
+  offset: 1, 1
+  index: -1
+dia
+  rotate: false
+  xy: 1041, 221
+  size: 169, 125
+  orig: 171, 127
+  offset: 1, 1
+  index: -1
+fx
+  rotate: true
+  xy: 570, 17
+  size: 329, 318
+  orig: 332, 326
+  offset: 2, 7
+  index: -1
+xx1
+  rotate: false
+  xy: 1089, 77
+  size: 71, 60
+  orig: 71, 60
+  offset: 0, 0
+  index: -1
+xx2
+  rotate: true
+  xy: 890, 99
+  size: 101, 111
+  orig: 101, 111
+  offset: 0, 0
+  index: -1
+xx3
+  rotate: false
+  xy: 890, 2
+  size: 95, 95
+  orig: 95, 95
+  offset: 0, 0
+  index: -1

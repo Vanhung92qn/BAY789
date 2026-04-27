@@ -1,0 +1,20 @@
+
+sangKQ.png
+size: 1207,1009
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Light-03
+  rotate: true
+  xy: 2, 362
+  size: 645, 1203
+  orig: 652, 1210
+  offset: 3, 2
+  index: -1
+NapHop
+  rotate: true
+  xy: 2, 2
+  size: 358, 446
+  orig: 358, 446
+  offset: 0, 0
+  index: -1
