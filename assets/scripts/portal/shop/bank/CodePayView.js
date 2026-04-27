@@ -94,14 +94,14 @@ var helper = require('Helper');
             this.interval = null;
             
             // ✅ LocalStorage key cho payment state
-            this.PAYMENT_STATE_KEY = 'mpay247_payment_state_' + cc.LoginController.getInstance().getLoginResponse().UserID;
+            this.PAYMENT_STATE_KEY = 'qipay_payment_state_' + cc.LoginController.getInstance().getLoginResponse().UserID;
             
-            // ✅ MPAY247 TỰ ĐỘNG CHỌN BANK - TẮT HOÀN TOÀN BANK SELECTION
+            // ✅ QIPAY TỰ ĐỘNG CHỌN BANK - TẮT HOÀN TOÀN BANK SELECTION
             if (this.lbSelectedBank) {
-                this.lbSelectedBank.string = 'MPAY247 TỰ ĐỘNG';
+                this.lbSelectedBank.string = 'QIPAY TỰ ĐỘNG';
             }
             
-            // ✅ Ẩn dropdown menu bank (MPAY247 tự động chọn)
+            // ✅ Ẩn dropdown menu bank (QiPay tự động chọn)
             if (this.animationMenuBank && this.animationMenuBank.node) {
                 this.animationMenuBank.node.active = false;
             }
@@ -120,9 +120,10 @@ var helper = require('Helper');
             // ✅ Track QR visibility state
             this.isQrVisible = true; // Mặc định QR hiển thị (khi có order)
            
-            // Gọi API để lấy Config riêng cho MPAY247 (Min/Max khác với Bank Tay)
-            cc.PopupController.getInstance().showBusy();
-            this.getMPay247Config();
+            // ✅ QiPay min/max hardcode tren client (server validate cuoi cung)
+            this.min = 10000;
+            this.max = 50000000;
+            this.rate = 1;
 
             // btnXoaTienNhap
             this.btnXoaTienNhap.node.on('click', this.xoaTienNhap, this);
@@ -155,7 +156,7 @@ var helper = require('Helper');
                 var savedState = this.loadPaymentState();
                 if (savedState && savedState.status === 'CREATED') {
                     // ✅ Có state trong localStorage → Restore từ server để đồng bộ
-                    cc.log('[MPAY247] Found saved state, checking with server...');
+                    cc.log('[QiPay] Found saved state, checking with server...');
                     this.checkPaymentStatusFromServer(savedState);
                     return; // Exit early, sẽ render UI sau khi có response từ server
                 }
@@ -168,10 +169,10 @@ var helper = require('Helper');
                 if (this.Trang1) this.Trang1.active = true;
                 if (this.Trang2) this.Trang2.active = false;
                 
-                cc.log('[MPAY247] No current order, showing Trang1');
+                cc.log('[QiPay] No current order, showing Trang1');
             } else {
                 // ✅ Đã có lệnh → Restore Trang2 và countdown
-                cc.log('[MPAY247] Restoring state:', this.currentDepositOrder);
+                cc.log('[QiPay] Restoring state:', this.currentDepositOrder);
                 this.renderTrang2WithState(this.currentDepositOrder);
             }
 
@@ -232,114 +233,8 @@ var helper = require('Helper');
 
 
 
-        // ========== MPAY247 CONFIG (MIN/MAX RIÊNG) ==========
-        
-        getMPay247Config: function () {
-            // Gọi API để lấy Config riêng cho MPAY247 (Min/Max khác với Bank Tay)
-            var command = new cc.GetMPay247ConfigCommand();
-            command.execute(this);
-        },
+        // ========== QIPAY (KHONG CAN GET CONFIG/BANK LIST - SERVER TU CHON) ==========
 
-        onGetMPay247ConfigResponse: function (response) {
-            // Response: { ResponseCode: 1, Data: { MinAmount, MaxAmount, Rate } }
-            if (response && response.Data) {
-                this.min = response.Data.MinAmount || 10000;
-                this.max = response.Data.MaxAmount || 500000000;
-                this.rate = response.Data.Rate || 1;
-                
-                cc.log('[MPAY247] Config loaded - Min:', this.min, 'Max:', this.max, 'Rate:', this.rate);
-            } else {
-                // Fallback
-                this.min = 10000;
-                this.max = 500000000;
-                this.rate = 1;
-                cc.log('[MPAY247] Using default config');
-            }
-            
-            // ✅ MPAY247 TỰ ĐỘNG CHỌN BANK - KHÔNG CẦN GỌI BANK LIST
-            cc.PopupController.getInstance().hideBusy();
-        },
-
-        onGetMPay247ConfigError: function (response) {
-            cc.log('[MPAY247] Config error:', response);
-            // Fallback to default
-            this.min = 10000;
-            this.max = 500000000;
-            this.rate = 1;
-            
-            // ✅ MPAY247 TỰ ĐỘNG CHỌN BANK - KHÔNG CẦN GỌI BANK LIST
-            cc.PopupController.getInstance().hideBusy();
-        },
-
-        // ✅ Lấy bank list từ MPAY247 qua server
-        getMPay247BankList: function () {
-            var command = new cc.GetMPay247BankListCommand();
-            command.execute(this);
-        },
-
-        onGetMPay247BankListResponse: function (response) {
-            if (response && response.Data && response.Data.Banks) {
-                var bankList = response.Data.Banks;
-                cc.log('[MPAY247] Bank list loaded from server:', bankList.length, 'banks');
-                
-                // Hiển thị danh sách banks trong dropdown
-                this.toggleChooseValue.resetListChooseValue();
-
-                var self = this;
-                var posY = -35;
-                bankList.forEach(function (bank) {
-                    self.toggleChooseValue.initializeToggleChooseValue(
-                        self,
-                        "CodePayView",
-                        "selectBankEvent",
-                        bank,
-                        bank.BankName || bank.OperatorName,
-                        posY
-                    );
-                    posY -= 50;
-                });
-            } else {
-                cc.log('[MPAY247] Failed to load bank list, using fallback');
-                this.initBankListFallback();
-            }
-            
-            cc.PopupController.getInstance().hideBusy();
-        },
-
-        onGetMPay247BankListError: function (response) {
-            cc.log('[MPAY247] Bank list error:', response);
-            // Fallback to hardcoded list
-            this.initBankListFallback();
-            cc.PopupController.getInstance().hideBusy();
-        },
-
-        // ✅ Fallback: Nếu server không trả về bank list
-        initBankListFallback: function () {
-            cc.log('[MPAY247] Using fallback bank list');
-            var bankListFallback = [
-                { OperatorName: 'Vietcombank', OperatorCode: 'VCB', BankOperatorsSecondaryID: 0 },
-                { OperatorName: 'Techcombank', OperatorCode: 'TCB', BankOperatorsSecondaryID: 0 },
-                { OperatorName: 'MB BANK', OperatorCode: 'MB', BankOperatorsSecondaryID: 0 },
-                { OperatorName: 'MSB', OperatorCode: 'MSB', BankOperatorsSecondaryID: 0 }
-            ];
-
-            this.toggleChooseValue.resetListChooseValue();
-
-            var self = this;
-            var posY = -35;
-            bankListFallback.forEach(function (bank) {
-                self.toggleChooseValue.initializeToggleChooseValue(
-                    self,
-                    "CodePayView",
-                    "selectBankEvent",
-                    bank,
-                    bank.OperatorName,
-                    posY
-                );
-                posY -= 50;
-            });
-        },
-		
 
 
 
@@ -385,7 +280,7 @@ var helper = require('Helper');
         },
          setLBSelectedBank: function (bank) {
             // ✅ FIX: Lưu thông tin bank CHÍNH XÁC
-            cc.log('[MPAY247] setLBSelectedBank - bank:', JSON.stringify(bank));
+            cc.log('[QiPay] setLBSelectedBank - bank:', JSON.stringify(bank));
             
             this.selectedBank = bank;
             this.selectedBankName = bank.OperatorName || bank.BankName || bank;
@@ -393,7 +288,7 @@ var helper = require('Helper');
             
             this.lbSelectedBank.string = this.selectedBankName;
             
-            cc.log('[MPAY247] After setLBSelectedBank - Name:', this.selectedBankName, 'Code:', this.selectedBankCode);
+            cc.log('[QiPay] After setLBSelectedBank - Name:', this.selectedBankName, 'Code:', this.selectedBankCode);
             
             // Reset thông tin hiển thị
             this.lbInfoBankAccountNumber.string = "Nhập số tiền và nhấn 'Lấy thông tin'";
@@ -452,9 +347,9 @@ var helper = require('Helper');
         },
 
         openMenuBankClicked: function () {
-            // ✅ MPAY247 TỰ ĐỘNG CHỌN BANK - TẮT HOÀN TOÀN
-            cc.log('[MPAY247] Bank selection disabled - MPAY247 auto-selects bank');
-            cc.PopupController.getInstance().showMessage('MPAY247 sẽ tự động chọn ngân hàng khả dụng cho bạn');
+            // ✅ QiPay TỰ ĐỘNG CHỌN BANK - TẮT HOÀN TOÀN
+            cc.log('[QiPay] Bank selection disabled - QiPay auto-selects bank');
+            cc.PopupController.getInstance().showMessage('QiPay sẽ tự động chọn ngân hàng khả dụng cho bạn');
             return;
         },
 
@@ -465,7 +360,7 @@ var helper = require('Helper');
         selectBankEvent: function(event, data) {
             // data là object bank từ toggleChooseValue
             // Có thể có: OperatorName, BankName, OperatorCode, BankOperatorsSecondaryID, etc.
-            cc.log('[MPAY247] selectBankEvent - data:', JSON.stringify(data));
+            cc.log('[QiPay] selectBankEvent - data:', JSON.stringify(data));
             
             // ✅ FIX: Lưu thông tin bank đã chọn CHÍNH XÁC
             this.selectedBank = data;
@@ -473,7 +368,7 @@ var helper = require('Helper');
             this.selectedBankCode = data.OperatorCode || data.bankCode || '';
             this.bankCode = this.selectedBankCode; // ✅ Lưu bankCode để gửi lên server
             
-            cc.log('[MPAY247] Selected Bank:', this.selectedBankName, 'Code:', this.selectedBankCode);
+            cc.log('[QiPay] Selected Bank:', this.selectedBankName, 'Code:', this.selectedBankCode);
             
             // Set label hiển thị tên bank
             if (data.OperatorName) {
@@ -521,7 +416,7 @@ var helper = require('Helper');
             this.amount = cc.Tool.getInstance().removeDot(this.editBoxValue.string);
             this.VarAmount = helper.getOnlyNumberInString(this.editBoxValue.string);
             
-            // Bank API (MPAY247) không bắt buộc chọn bank - MPAY247 sẽ tự động chọn bank account
+            // Bank API (QiPay) không bắt buộc chọn bank - QiPay sẽ tự động chọn bank account
             // Validation - Check bank đã chọn (optional cho Bank API)
             // Note: Bank API không cần chọn bank, nhưng có thể chọn để biết loại bank sẽ nhận
             var selectedBankText = this.lbSelectedBank ? this.lbSelectedBank.string : '';
@@ -550,9 +445,9 @@ var helper = require('Helper');
             var amountStr = cc.Tool.getInstance().removeDot(this.editBoxValue.string);
             this.amount = parseInt(amountStr) || 0;
             
-            cc.log('[MPAY247] Validating - Amount:', this.amount, 'Min:', this.min, 'Max:', this.max);
+            cc.log('[QiPay] Validating - Amount:', this.amount, 'Min:', this.min, 'Max:', this.max);
             
-            // Validation với min/max riêng cho MPAY247 (từ Web.config)
+            // Validation với min/max riêng cho QiPay (từ Web.config)
             if (this.max && this.amount > this.max) {
                 cc.PopupController.getInstance().showMessage('Số tiền nạp tối đa là ' + cc.Tool.getInstance().formatNumber(this.max) + ' đ');
                 this.audioErorr.loop = false;
@@ -567,112 +462,109 @@ var helper = require('Helper');
                 return;
             }
 
-            // Chuẩn bị gọi API nạp tiền Bank API MPAY247
-            // ✅ MPAY247 tự động chọn ngân hàng - không cần gửi BankCode
-            this.VarAmount = this.amount;        // Số tiền nạp
-            this.VarOperatorID = 0;              // Bank API không cần OperatorID
-            this.VarBankType = 2;                // 2 = Bank API (MPAY247)
+            // ✅ Chuẩn bị gọi API nạp tiền QiPay - server tự chọn bank
+            this.VarAmount = this.amount;
 
-            cc.log('[MPAY247] Sending request - Amount:', this.VarAmount, 'BankType:', this.VarBankType);
+            cc.log('[QiPay] Sending RequestDeposit - Amount:', this.VarAmount);
 
-            // Gọi API tạo order
-            var Naptienbanking = new cc.Naptienbanking;
-            Naptienbanking.execute(this);
+            cc.PopupController.getInstance().showBusy();
+            var napTienQiPayCommand = new cc.NapTienQiPayCommand();
+            napTienQiPayCommand.execute(this);
             this.activeTimeConfirm();
             this.audioClickNap.loop = false;
             this.audioClickNap.play();
         },
-    onNaptienbankingResponse:function(data){
-        // Response từ MPAY247 API
-        // data: { ResponseCode: 1, BankType: 2, Orders: { Amount, Content, QRData, Banks: { BankName, MasterBankAccount, MasterBankName } } }
-        cc.log('[MPAY247] Response:', JSON.stringify(data));
-        
-        // Check ResponseCode
+
+    onNapTienQiPayResponse: function (data) {
+        // Response tu Portal /api/QiPay/RequestDeposit
+        // data: { ResponseCode:1, Orders: { Data: { errorCode, depositId, requestId, qrUrl, chargeCode, bankAccount, bankAccountName, bankProvider, amount, timeToExpired } } }
+        cc.log('[QiPay] Response:', JSON.stringify(data));
+
         if (!data || data.ResponseCode !== 1) {
-            var errorMsg = data && data.Message ? data.Message : 'Không nhận được phản hồi từ server';
-            cc.PopupController.getInstance().showMessageError(errorMsg);
-            return;
-        }
-        
-        // Check Orders
-        if (!data.Orders || !data.Orders.Banks) {
-            cc.PopupController.getInstance().showMessageError('Không nhận được thông tin ngân hàng từ server');
+            var errMsg = data && data.Message ? data.Message : 'Không nhận được phản hồi từ server';
+            cc.PopupController.getInstance().showMessageError(errMsg);
             return;
         }
 
-        var orders = data.Orders;
-        var banks = orders.Banks;
-        
-        // ✅ Show toggle button when QR is loaded
-        if (this.btnToggleQr) {
-            this.btnToggleQr.node.active = true;
+        if (!data.Orders || !data.Orders.Data) {
+            cc.PopupController.getInstance().showMessageError('Không nhận được thông tin nạp từ server');
+            return;
         }
-        this.isQrVisible = true; // Reset to visible
-        this.updateToggleQrButtonText();
 
-        // Validate dữ liệu từ API
+        var d = data.Orders.Data;
+
+        // Build "orders" + "banks" theo cau truc cu de tai su dung renderTrang2WithState/savePaymentState
+        var orders = {
+            Amount: d.amount,
+            Content: d.chargeCode,        // noi dung CK
+            QRData: d.qrUrl,              // URL anh QR
+            RequestID: d.requestId,
+            DepositID: d.depositId,
+            TimeToExpired: d.timeToExpired || 900
+        };
+        var banks = {
+            BankName: d.bankProvider || 'QiPay',
+            MasterBankAccount: d.bankAccount || '',
+            MasterBankName: d.bankAccountName || ''
+        };
+
         if (!banks.MasterBankAccount || !banks.MasterBankName) {
             cc.PopupController.getInstance().showMessageError('Thông tin ngân hàng không đầy đủ');
             return;
         }
 
-        // ✅ FIX: BẮT BUỘC phải có QRData từ MPAY247
         if (!orders.QRData || orders.QRData === '') {
-            cc.PopupController.getInstance().showMessageError('Không nhận được mã QR từ MPAY247. Vui lòng thử lại.');
-            cc.error('[MPAY247] QRData missing from API response');
+            cc.PopupController.getInstance().showMessageError('Không nhận được mã QR từ QiPay. Vui lòng thử lại.');
+            cc.error('[QiPay] qrUrl missing from API response');
             return;
         }
 
-        // Clear QR code cũ trước khi load mới
+        // ✅ Show toggle button
+        if (this.btnToggleQr) this.btnToggleQr.node.active = true;
+        this.isQrVisible = true;
+        this.updateToggleQrButtonText();
+
+        // Clear QR cu
         this.clearQRCode();
 
-        // Hiển thị thông tin ngân hàng từ API
-        this.lbInfoBankAccountNumber.string = banks.MasterBankAccount || '';
-        this.lbInfoBankAccountName.string = banks.MasterBankName || '';
+        // Hien thi thong tin ngan hang
+        this.lbInfoBankAccountNumber.string = banks.MasterBankAccount;
+        this.lbInfoBankAccountName.string = banks.MasterBankName;
         this.lbInfoBankDesc.string = orders.Content || '';
-        this.lbChiNhanhBankDesc.string = "Hồ Chí Minh"; // Hardcode
+        this.lbChiNhanhBankDesc.string = 'Toàn Quốc';
 
-        // Hiển thị số tiền và ngân hàng đã chọn
         if (this.lbInfoAmount) {
             this.lbInfoAmount.node.active = true;
             this.lbInfoAmount.string = cc.Tool.getInstance().formatNumber(orders.Amount) + ' đ';
         }
         if (this.lbInfoSelectedBank) {
             this.lbInfoSelectedBank.node.active = true;
-            this.lbInfoSelectedBank.string = banks.BankName || 'Bank API';
+            this.lbInfoSelectedBank.string = banks.BankName;
         }
 
-        // ✅ Xử lý QR Code - BẮT BUỘC từ MPAY247, KHÔNG FALLBACK VietQR
-        const self = this;
+        // QR code - QiPay tra qrUrl la URL anh PNG sang
+        var self = this;
         var qrData = orders.QRData;
-        
-        // Check định dạng QRData
+
         if (qrData.indexOf('data:image') === 0 || qrData.indexOf('http') === 0 || qrData.indexOf('https') === 0) {
-            // ✅ QRData là URL hoặc base64 image
-            cc.log('[MPAY247] QRData is image URL/base64');
+            cc.log('[QiPay] qrUrl is image URL');
             cc.loader.load({ url: qrData, type: 'png' }, function (err, tex) {
                 if (err) {
-                    cc.error('[MPAY247] Failed to load QR image:', err);
+                    cc.error('[QiPay] Failed to load QR image:', err);
                     cc.PopupController.getInstance().showMessageError('Không thể tải mã QR. Vui lòng thử lại.');
                     return;
                 }
                 self.displayQRCode(tex);
             });
         } else if (qrData.length > 20 && qrData.indexOf('0002010102') === 0) {
-            // ✅ QRData là raw QR string (EMVCo format - Vietnam QR Pay)
-            cc.log('[MPAY247] QRData is EMVCo QR string, generating image...');
-            
-            // Generate QR image từ string using external API
+            // QR string EMVCo format (Vietnam QR Pay) - render qua external service
+            cc.log('[QiPay] qrUrl is EMVCo string, generating image...');
             var qrImageUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=' + encodeURIComponent(qrData);
-            
             cc.loader.load({ url: qrImageUrl, type: 'png' }, function (err, tex) {
                 if (err) {
-                    cc.error('[MPAY247] Failed to generate QR from string:', err);
-                    // Fallback: Try another QR API
                     var fallbackUrl = 'https://quickchart.io/qr?text=' + encodeURIComponent(qrData) + '&size=300';
                     cc.loader.load({ url: fallbackUrl, type: 'png' }, function (err2, tex2) {
                         if (err2) {
-                            cc.error('[MPAY247] Fallback QR API also failed:', err2);
                             cc.PopupController.getInstance().showMessageError('Không thể tạo mã QR. Vui lòng thử lại.');
                             return;
                         }
@@ -683,34 +575,36 @@ var helper = require('Helper');
                 self.displayQRCode(tex);
             });
         } else {
-            // QRData không đúng định dạng
-            cc.error('[MPAY247] Invalid QRData format:', qrData);
-            cc.PopupController.getInstance().showMessageError('Định dạng mã QR không hợp lệ. Vui lòng thử lại.');
+            cc.error('[QiPay] Invalid qrUrl format:', qrData);
+            cc.PopupController.getInstance().showMessageError('Định dạng mã QR không hợp lệ.');
             return;
         }
 
-        // ✅ Lưu trạng thái lệnh nạp để giữ khi ẩn/hiện popup
+        // Luu state de restore khi popup an/hien
         this.currentDepositOrder = {
             orders: orders,
             banks: banks,
             qrData: qrData,
             timestamp: Date.now(),
-            requestId: orders.RequestID || null, // ✅ Lưu RequestID để check status
-            status: 'CREATED' // ✅ Trạng thái: CREATED, PAID, FAILED, EXPIRED
+            requestId: orders.RequestID || null,
+            status: 'CREATED'
         };
 
-        // ✅ Start countdown timer (15 phút = 900 giây)
-        this.fixTime = 900; // 15 minutes for Bank API
+        // Countdown - su dung timeToExpired tu server (mac dinh 900s = 15 phut)
+        this.fixTime = orders.TimeToExpired || 900;
         this.startCountdown();
-        
-        // ✅ Lưu vào localStorage để persist khi đóng prefab
         this.savePaymentState();
 
-        // Chuyển sang Trang 2
         this.Trang1.active = false;
         this.Trang2.active = true;
 
         cc.PopupController.getInstance().showMessage('Đã tạo yêu cầu nạp tiền thành công!');
+    },
+
+    onNapTienQiPayResponseError: function (data) {
+        cc.PopupController.getInstance().hideBusy();
+        var msg = (data && data.Message) ? data.Message : 'Có lỗi xảy ra, vui lòng thử lại';
+        cc.PopupController.getInstance().showMessageError(msg);
     },
     
     // ✅ Countdown timer functions
@@ -737,7 +631,7 @@ var helper = require('Helper');
                 this.lbCountdown.string = '⏰ HẾT THỜI GIAN';
             }
             
-            cc.log('[MPAY247] Countdown expired, auto-resetting to Trang1');
+            cc.log('[QiPay] Countdown expired, auto-resetting to Trang1');
             
             // ✅ Gọi server để đánh dấu lệnh FAILED (nếu chưa thanh toán)
             this.markPaymentAsFailed();
@@ -779,7 +673,7 @@ var helper = require('Helper');
     },
 
     // ✅ loadVietQR đã bị XÓA - không dùng fallback VietQR nữa
-    // MPAY247 phải trả về QRData, không có thì báo lỗi
+    // QiPay phải trả về QRData, không có thì báo lỗi
 
     clearQRCode: function() {
         // Xóa tất cả QR code cũ trước khi load mới
@@ -800,7 +694,7 @@ var helper = require('Helper');
         }
         this.isQrVisible = true; // Reset state
         
-        cc.log('[MPAY247] QR code cleared and container hidden');
+        cc.log('[QiPay] QR code cleared and container hidden');
     },
 
     displayQRCode: function(tex) {
@@ -842,12 +736,9 @@ var helper = require('Helper');
         this.isQrVisible = true;
         this.updateToggleQrButtonText();
         
-        cc.log('[MPAY247] QR code displayed and container shown');
+        cc.log('[QiPay] QR code displayed and container shown');
     },
 
-    onNaptienbankingResponseError:function(data){
-        cc.PopupController.getInstance().showMessageError(data.Message);
-    },
     backToTrang1: function () {
         this.NotificationPopup.active = true; // Hiện bảng thông báo
     },
@@ -907,7 +798,7 @@ var helper = require('Helper');
         // Update button text
         this.updateToggleQrButtonText();
         
-        cc.log('[MPAY247] QR toggled:', this.isQrVisible ? 'Visible' : 'Hidden');
+        cc.log('[QiPay] QR toggled:', this.isQrVisible ? 'Visible' : 'Hidden');
     },
     
     // ✅ Update button text based on QR state
@@ -954,9 +845,9 @@ var helper = require('Helper');
         
         try {
             cc.sys.localStorage.setItem(this.PAYMENT_STATE_KEY, JSON.stringify(state));
-            cc.log('[MPAY247] Payment state saved to localStorage');
+            cc.log('[QiPay] Payment state saved to localStorage');
         } catch (e) {
-            cc.error('[MPAY247] Failed to save payment state:', e);
+            cc.error('[QiPay] Failed to save payment state:', e);
         }
     },
     
@@ -969,7 +860,7 @@ var helper = require('Helper');
             
             // ✅ Check nếu đã hết hạn (15 phút)
             if (state.expiryTime && Date.now() > state.expiryTime) {
-                cc.log('[MPAY247] Saved state expired, clearing...');
+                cc.log('[QiPay] Saved state expired, clearing...');
                 this.clearPaymentState();
                 return null;
             }
@@ -980,10 +871,10 @@ var helper = require('Helper');
                 state.fixTime = Math.max(0, Math.floor(remainingMs / 1000));
             }
             
-            cc.log('[MPAY247] Payment state loaded from localStorage, remaining time:', state.fixTime);
+            cc.log('[QiPay] Payment state loaded from localStorage, remaining time:', state.fixTime);
             return state;
         } catch (e) {
-            cc.error('[MPAY247] Failed to load payment state:', e);
+            cc.error('[QiPay] Failed to load payment state:', e);
             return null;
         }
     },
@@ -991,9 +882,9 @@ var helper = require('Helper');
     clearPaymentState: function () {
         try {
             cc.sys.localStorage.removeItem(this.PAYMENT_STATE_KEY);
-            cc.log('[MPAY247] Payment state cleared from localStorage');
+            cc.log('[QiPay] Payment state cleared from localStorage');
         } catch (e) {
-            cc.error('[MPAY247] Failed to clear payment state:', e);
+            cc.error('[QiPay] Failed to clear payment state:', e);
         }
     },
     
@@ -1001,12 +892,12 @@ var helper = require('Helper');
     checkAndRestorePaymentState: function () {
         var savedState = this.loadPaymentState();
         if (!savedState || savedState.status !== 'CREATED') {
-            cc.log('[MPAY247] No valid saved state found');
+            cc.log('[QiPay] No valid saved state found');
             return;
         }
         
         // ✅ Có state → Check với server để đồng bộ
-        cc.log('[MPAY247] Found saved state, will check with server on onEnable');
+        cc.log('[QiPay] Found saved state, will check with server on onEnable');
         // Note: Không restore ngay ở onLoad, chờ onEnable để render UI
     },
     
@@ -1014,7 +905,7 @@ var helper = require('Helper');
     checkPaymentStatusFromServer: function (savedState) {
         // TODO: Gọi API check status từ server
         // Tạm thời restore trực tiếp từ localStorage
-        cc.log('[MPAY247] Restoring from saved state (server check not implemented yet)');
+        cc.log('[QiPay] Restoring from saved state (server check not implemented yet)');
         
         // ✅ Restore currentDepositOrder từ savedState
         this.currentDepositOrder = {
@@ -1034,7 +925,7 @@ var helper = require('Helper');
             this.renderTrang2WithState(this.currentDepositOrder);
         } else {
             // ✅ Hết time → Reset về Trang1
-            cc.log('[MPAY247] Saved state expired, resetting to Trang1');
+            cc.log('[QiPay] Saved state expired, resetting to Trang1');
             this.autoResetToTrang1();
         }
     },
@@ -1074,7 +965,7 @@ var helper = require('Helper');
             this.startCountdown();
         }
         
-        cc.log('[MPAY247] Trang2 rendered with saved state');
+        cc.log('[QiPay] Trang2 rendered with saved state');
     },
     
     // ✅ Restore QR Code từ qrData đã lưu
@@ -1093,7 +984,7 @@ var helper = require('Helper');
             // QRData là URL hoặc base64 image
             cc.loader.load({ url: qrData, type: 'png' }, function (err, tex) {
                 if (err) {
-                    cc.error('[MPAY247] Failed to restore QR image:', err);
+                    cc.error('[QiPay] Failed to restore QR image:', err);
                     return;
                 }
                 self.displayQRCode(tex);
@@ -1107,7 +998,7 @@ var helper = require('Helper');
                     var fallbackUrl = 'https://quickchart.io/qr?text=' + encodeURIComponent(qrData) + '&size=300';
                     cc.loader.load({ url: fallbackUrl, type: 'png' }, function (err2, tex2) {
                         if (err2) {
-                            cc.error('[MPAY247] Failed to restore QR from string:', err2);
+                            cc.error('[QiPay] Failed to restore QR from string:', err2);
                             return;
                         }
                         self.displayQRCode(tex2);
@@ -1121,7 +1012,7 @@ var helper = require('Helper');
     
     // ✅ Tự động reset về Trang1 khi hết countdown
     autoResetToTrang1: function () {
-        cc.log('[MPAY247] Auto-resetting to Trang1...');
+        cc.log('[QiPay] Auto-resetting to Trang1...');
         
         // Clear state
         this.currentDepositOrder = null;
@@ -1156,7 +1047,7 @@ var helper = require('Helper');
         // Ví dụ: POST /api/MPay247/MarkPaymentFailed
         // Body: { RequestID: this.currentDepositOrder.requestId }
         
-        cc.log('[MPAY247] Marking payment as FAILED (server call not implemented yet)');
+        cc.log('[QiPay] Marking payment as FAILED (server call not implemented yet)');
         
         // Update local state
         if (this.currentDepositOrder) {
